@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — SADAM</title>
+    <meta
+      name="description"
+      content="Contact Sadam for plans, coverage and business solutions."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section
+        class="page-hero"
+        style="
+          --hero-img: url(&quot;https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1800&q=85&quot;);
+        "
+      >
+        <div class="wrap">
+          <div class="crumbs reveal">
+            <a href="index.html">Home</a> / Contact
+          </div>
+          <span class="eyebrow reveal">GET IN TOUCH</span>
+          <h1 class="reveal">Let's <span class="gradient">connect.</span></h1>
+          <p class="lead reveal">
+            Questions about plans, coverage or business solutions? Send us a
+            message and we'll reply with a reference number.
+          </p>
+          <div class="actions reveal"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">WAYS TO REACH US</span>
+            <h2>We're here to <span class="gradient">help.</span></h2>
+            <div class="grid g2" style="margin-top: 20px">
+              <div class="card">
+                <div class="icon">✉</div>
+                <h3>Email</h3>
+                <p>
+                  <a class="inl" href="mailto:h.sadam2011@gmail.com"
+                    >h.sadam2011@gmail.com</a
+                  >
+                </p>
+              </div>
+              <div class="card">
+                <div class="icon">☎</div>
+                <h3>Phone</h3>
+                <p><a class="inl" href="tel:0708405090">0708405090</a></p>
+              </div>
+              <div class="card">
+                <div class="icon">◷</div>
+                <h3>Hours</h3>
+                <p>24/7 online · Phone 8am–8pm</p>
+              </div>
+              <div class="card">
+                <div class="icon">⌖</div>
+                <h3>Business</h3>
+                <p><a class="tag" href="enterprise.html">Talk to Sales ↗</a></p>
+              </div>
+            </div>
+            <div class="actions">
+              <button class="btn" data-modal="callback">
+                ☎ Request a callback</button
+              ><button class="btn secondary" data-modal="track">
+                Track an order</button
+              ><button class="btn secondary" data-assistant>Ask Sadi ✦</button>
+            </div>
+          </div>
+          <div class="card reveal right">
+            <h3>Send us a message</h3>
+            <form class="form" data-endpoint="/api/contact">
+              <input
+                required
+                name="name"
+                placeholder="Your name"
+                aria-label="Your name"
+              />
+              <input
+                required
+                type="email"
+                name="email"
+                placeholder="Email address"
+                aria-label="Email address"
+              />
+              <select name="interest" aria-label="Service interest">
+                <option value="">I'm interested in...</option>
+                <option>5G Mobile</option>
+                <option>Fiber Internet</option>
+                <option>Business Solutions</option>
+                <option>Cloud Connectivity</option>
+                <option>Smart IoT</option>
+                <option>Other</option>
+              </select>
+              <textarea
+                required
+                name="message"
+                placeholder="Tell us about your needs..."
+                aria-label="Your message"
+              ></textarea>
+              <input
+                class="hp"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <button class="btn" type="submit">Send Message ↗</button>
+              <p class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">QUICK ANSWERS</span>
+            <h2>Common <span class="gradient">questions.</span></h2>
+          </div>
+          <div class="reveal right">
+            <div class="faq open">
+              <button aria-expanded="true">
+                How quickly will I get a reply? <span>+</span>
+              </button>
+              <p>Most messages are answered within one business day.</p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Where can I check service status? <span>+</span>
+              </button>
+              <p>See the Network page for live regional status.</p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                How do I order a plan? <span>+</span>
+              </button>
+              <p>Choose a plan on the Plans page and submit the order form.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>

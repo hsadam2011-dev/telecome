@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Edge Computing — SADAM</title>
+    <meta
+      name="description"
+      content="Bringing compute and connectivity closer to where it&#x27;s needed."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section
+        class="page-hero"
+        style="
+          --hero-img: url(&quot;https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1800&q=85&quot;);
+        "
+      >
+        <div class="wrap">
+          <div class="crumbs reveal">
+            <a href="index.html">Home</a> /
+            <a href="index.html#innovation">Innovation</a> / Edge Computing
+          </div>
+          <span class="eyebrow reveal">INNOVATION · EDGE COMPUTING</span>
+          <h1 class="reveal">Edge <span class="gradient">computing.</span></h1>
+          <p class="lead reveal">
+            Compute at the edge of the network cuts latency, saves bandwidth and
+            keeps sensitive data close to home.
+          </p>
+          <div class="actions reveal">
+            <a class="btn" href="enterprise.html">Request early access ↗</a
+            ><a class="btn secondary" href="contact.html">Contact sales →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">OVERVIEW</span>
+            <h2>What is <span class="gradient">Edge Computing?</span></h2>
+            <p>
+              Instead of sending everything to a distant data center, Sadam Edge
+              places compute nodes in our own points of presence. Applications
+              run within a few milliseconds of users and devices.
+            </p>
+            <p>
+              Typical workloads include video analytics, real-time AI inference,
+              content caching and industrial control.
+            </p>
+            <div class="chips" style="margin-top: 20px">
+              <span class="chip">Video analytics</span
+              ><span class="chip">Real-time AI inference</span
+              ><span class="chip">Content delivery</span>
+            </div>
+          </div>
+          <div class="photo-wrap reveal right">
+            <img
+              class="photo"
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000&q=85"
+              alt="Edge Computing"
+            />
+            <div class="float-badge">
+              <strong>◇</strong><span>Sadam innovation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">KEY FEATURES</span>
+            <h2>Built for <span class="gradient">real life.</span></h2>
+            <p class="lead">
+              Everything included to get the most out of Edge Computing.
+            </p>
+          </div>
+          <div class="grid g3">
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Single-digit latency</h3>
+              <p>Compute a few hops from your users.</p>
+            </article>
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Bandwidth savings</h3>
+              <p>Process locally, send only results upstream.</p>
+            </article>
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Data locality</h3>
+              <p>Keep regulated data within a region.</p>
+            </article>
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Container platform</h3>
+              <p>Deploy standard containers to edge nodes.</p>
+            </article>
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Global footprint</h3>
+              <p>Nodes across our network regions.</p>
+            </article>
+            <article class="card reveal tilt">
+              <div class="icon">◇</div>
+              <h3>Cloud integration</h3>
+              <p>Seamless links to public clouds.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">BY THE NUMBERS</span>
+            <h2>See the <span class="gradient">difference.</span></h2>
+            <p class="lead">
+              Illustrative data loaded from the Sadam API. Replace with verified
+              measurements before launch.
+            </p>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal">
+              <h3>Latency by approach</h3>
+              <p>Milliseconds, lower is better</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="latency"
+                  aria-label="Latency by approach"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Traffic mix</h3>
+              <p>Estimated usage by service</p>
+              <div class="chartbox">
+                <canvas data-stat="traffic" aria-label="Traffic mix"></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Daily traffic pattern</h3>
+              <p>Relative load across 24 hours</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="hourly"
+                  aria-label="Daily traffic pattern"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Customer satisfaction</h3>
+              <p>Quarterly score vs target</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="satisfaction"
+                  aria-label="Customer satisfaction"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="orb a"></div>
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">IN THE FIELD</span>
+            <h2>See it in <span class="gradient">action.</span></h2>
+            <p class="lead">
+              A look at the people, places and technology behind Edge Computing.
+            </p>
+          </div>
+          <div class="strip">
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=80"
+                alt="Edge nodes"
+              />
+              <figcaption>Edge nodes</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+                alt="Compute close to users"
+              />
+              <figcaption>Compute close to users</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"
+                alt="Real-time inference"
+              />
+              <figcaption>Real-time inference</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">SPECIFICATIONS</span>
+            <h2>The <span class="gradient">details.</span></h2>
+            <p>
+              Indicative specifications for this demo. Actual performance varies
+              by coverage, device and plan.
+            </p>
+            <h3 style="margin-top: 28px">Great for</h3>
+            <ul class="features">
+              <li>Video analytics</li>
+              <li>Real-time AI inference</li>
+              <li>Content delivery</li>
+              <li>Industrial control loops</li>
+            </ul>
+          </div>
+          <div class="table-wrap reveal right">
+            <table class="tbl">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>Detail</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Stage</td>
+                  <td>Early access</td>
+                </tr>
+                <tr>
+                  <td>Latency</td>
+                  <td>1 – 5 ms to the edge</td>
+                </tr>
+                <tr>
+                  <td>Platform</td>
+                  <td>Containers / Kubernetes</td>
+                </tr>
+                <tr>
+                  <td>Locations</td>
+                  <td>Major network PoPs</td>
+                </tr>
+                <tr>
+                  <td>Accelerators</td>
+                  <td>GPU options planned</td>
+                </tr>
+                <tr>
+                  <td>Billing</td>
+                  <td>Usage-based</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">QUESTIONS</span>
+            <h2>Frequently asked <span class="gradient">questions.</span></h2>
+            <p>Can't find an answer? Our team is happy to help.</p>
+            <a class="btn secondary" href="contact.html">Contact support ↗</a>
+          </div>
+          <div class="reveal right">
+            <div class="faq open">
+              <button aria-expanded="true">
+                How is edge different from cloud? <span>+</span>
+              </button>
+              <p>
+                Cloud is centralized; edge places compute closer to users to cut
+                latency.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Can I run containers? <span>+</span>
+              </button>
+              <p>
+                Yes, standard container workloads are supported in early access.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Is it secure? <span>+</span>
+              </button>
+              <p>
+                Workloads are isolated, and traffic can ride private
+                connectivity.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">KEEP EXPLORING</span>
+            <h2>Related <span class="gradient">solutions.</span></h2>
+          </div>
+          <div class="grid g3">
+            <a class="card imgcard reveal tilt" href="cloud.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80"
+                  alt="Cloud Connectivity"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">SERVICE</span>
+                <h3>Cloud Connectivity</h3>
+                <p>
+                  Secure routes between your teams, applications, and cloud
+                  workloads.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a class="card imgcard reveal tilt" href="innovation-iot.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80"
+                  alt="Intelligent IoT"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">INNOVATION</span>
+                <h3>Intelligent IoT</h3>
+                <p>Networks that connect machines, sensors, and decisions.</p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a class="card imgcard reveal tilt" href="5g.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80"
+                  alt="5G Mobile Network"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">SERVICE</span>
+                <h3>5G Mobile Network</h3>
+                <p>
+                  Low-latency wireless experiences for streaming, gaming, and
+                  everyday life.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="cta-band reveal">
+            <span class="eyebrow">READY WHEN YOU ARE</span>
+            <h2>Make it yours.</h2>
+            <p class="lead">
+              Tell us what you need and we'll help you choose the right setup.
+            </p>
+            <div class="actions">
+              <a class="btn" href="enterprise.html">Request early access ↗</a
+              ><a class="btn secondary" href="contact.html">Talk to us →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>

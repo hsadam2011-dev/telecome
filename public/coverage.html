@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Coverage — SADAM</title>
+    <meta
+      name="description"
+      content="Check Sadam 5G and fiber coverage by city."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section
+        class="page-hero"
+        style="
+          --hero-img: url(&quot;https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=1800&q=85&quot;);
+        "
+      >
+        <div class="wrap">
+          <div class="crumbs reveal">
+            <a href="index.html">Home</a> / Coverage
+          </div>
+          <span class="eyebrow reveal">WHERE WE CONNECT</span>
+          <h1 class="reveal">
+            A network that <span class="gradient">goes further.</span>
+          </h1>
+          <p class="lead reveal">
+            Search demo coverage by city. Real address-level checks can be
+            connected to your own coverage database.
+          </p>
+          <div class="actions reveal"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">CHECK AVAILABILITY</span>
+            <h2>Is Sadam <span class="gradient">in your city?</span></h2>
+            <form class="checker" id="coverageForm">
+              <input
+                placeholder="Type a city or country, e.g. Kabul"
+                aria-label="City or country"
+              /><button class="btn" type="submit">Search ↗</button>
+            </form>
+            <div id="coverageOut"></div>
+          </div>
+          <div class="map reveal right" style="min-height: 420px">
+            <svg
+              class="lines"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d="M24 28 Q33 30 42 46" />
+              <path d="M42 46 Q55 30 65 30" />
+              <path d="M65 30 Q74 44 75 62" />
+              <path d="M42 46 Q30 52 18 55" />
+              <path d="M18 55 Q45 80 75 62" />
+              <path d="M24 28 Q45 10 65 30" />
+            </svg>
+            <div class="map-points">
+              <i class="dot" style="top: 28%; left: 24%"></i
+              ><i
+                class="dot"
+                style="top: 46%; left: 42%; animation-delay: 0.4s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 30%; left: 65%; animation-delay: 0.8s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 62%; left: 75%; animation-delay: 1.2s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 55%; left: 18%; animation-delay: 1.6s"
+              ></i>
+            </div>
+            <div class="card">
+              <h3>Not listed yet?</h3>
+              <p>
+                We're expanding. Tell us where you are and we'll let you know
+                when we arrive.
+              </p>
+              <a class="btn" href="contact.html">Ask our team ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">LEGEND</span>
+            <h2>What the <span class="gradient">labels mean.</span></h2>
+          </div>
+          <div class="grid g3">
+            <div class="card reveal">
+              <span class="badge ok">5G / Fiber</span>
+              <h3>Available</h3>
+              <p>Service is live — you can order today.</p>
+            </div>
+            <div class="card reveal">
+              <span class="badge soon">Rolling out</span>
+              <h3>Rolling out</h3>
+              <p>Construction under way — join the waiting list.</p>
+            </div>
+            <div class="card reveal">
+              <span class="badge plan">Planned</span>
+              <h3>Planned</h3>
+              <p>On our roadmap. Contact us to register interest.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">REACH</span>
+            <h2>Where we are <span class="gradient">growing.</span></h2>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal">
+              <h3>Coverage growth</h3>
+              <p>Percentage of population / homes reached</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="coverage"
+                  aria-label="Coverage growth"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Customers by region</h3>
+              <p>Thousands of connected customers</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="regions"
+                  aria-label="Customers by region"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="cta-band reveal">
+            <span class="eyebrow">READY WHEN YOU ARE</span>
+            <h2>Found your city?</h2>
+            <p class="lead">Choose a plan and get connected.</p>
+            <div class="actions">
+              <a class="btn" href="plans.html">Choose a plan ↗</a
+              ><a class="btn secondary" href="contact.html">Ask a question →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>

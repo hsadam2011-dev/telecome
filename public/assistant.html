@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sadi AI Assistant — SADAM</title>
+    <meta
+      name="description"
+      content="Meet Sadi, Sadam&#x27;s AI customer assistant for plans, coverage, troubleshooting and order tracking."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section
+        class="page-hero"
+        style="
+          --hero-img: url(&quot;https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1800&q=85&quot;);
+        "
+      >
+        <div class="wrap">
+          <div class="crumbs reveal">
+            <a href="index.html">Home</a> / Sadi AI
+          </div>
+          <span class="eyebrow reveal">AI ASSISTANT</span>
+          <h1 class="reveal">Meet <span class="gradient">Sadi.</span></h1>
+          <p class="lead reveal">
+            Sadam's AI customer assistant — plans, coverage, troubleshooting and
+            order tracking, any time of day.
+          </p>
+          <div class="actions reveal"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="orb a"></div>
+        <div class="wrap split" style="align-items: start">
+          <div class="reveal left" id="assistantMount"></div>
+          <div class="reveal right">
+            <span class="eyebrow">TRY ASKING</span>
+            <h2>What can <span class="gradient">Sadi do?</span></h2>
+            <div class="grid" style="gap: 12px; margin-top: 14px">
+              <button class="opt" data-assistant="Help me choose a plan">
+                <i>◈</i
+                ><span
+                  >Recommend a plan<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >Answer 3 questions or give a budget</small
+                  ></span
+                ></button
+              ><button
+                class="opt"
+                data-assistant="Is Sadam available in Dubai?"
+              >
+                <i>⌖</i
+                ><span
+                  >Check coverage<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >Type your city</small
+                  ></span
+                ></button
+              ><button class="opt" data-assistant="My internet is slow">
+                <i>⚙</i
+                ><span
+                  >Fix slow internet<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >A guided step-by-step plan</small
+                  ></span
+                ></button
+              ><button class="opt" data-assistant="Track my order">
+                <i>⌕</i
+                ><span
+                  >Track an order<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >Use your ORD- reference</small
+                  ></span
+                ></button
+              ><button
+                class="opt"
+                data-assistant="What is the cheapest 5G plan?"
+              >
+                <i>$</i
+                ><span
+                  >Compare prices<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >Cheapest, fastest or by budget</small
+                  ></span
+                ></button
+              ><button class="opt" data-assistant="Talk to a human">
+                <i>☎</i
+                ><span
+                  >Reach a person<br /><small
+                    class="muted"
+                    style="font-weight: 400"
+                    >Callback, phone or email</small
+                  ></span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">HOW IT WORKS</span>
+            <h2>
+              Smart, helpful and <span class="gradient">always honest.</span>
+            </h2>
+          </div>
+          <div class="grid g3">
+            <div class="card reveal tilt">
+              <div class="icon">✦</div>
+              <h3>Understands plain language</h3>
+              <p>
+                Just type or speak. Sadi works out whether you want prices,
+                coverage, support or a person.
+              </p>
+            </div>
+            <div class="card reveal tilt">
+              <div class="icon">◈</div>
+              <h3>Guided conversations</h3>
+              <p>
+                For bigger questions Sadi asks short follow-ups and gives clear
+                cards you can act on.
+              </p>
+            </div>
+            <div class="card reveal tilt">
+              <div class="icon">☎</div>
+              <h3>Humans on standby</h3>
+              <p>
+                Tap "Talk to a human" at any time for a callback, phone call or
+                email.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">PRIVACY &amp; SAFETY</span>
+            <h2>Built to be <span class="gradient">trustworthy.</span></h2>
+            <ul class="features">
+              <li>Chat history is kept on your device only</li>
+              <li>Sadi never asks for passwords or card numbers</li>
+              <li>It tells you when it isn't sure</li>
+              <li>
+                Optional: connect Claude on the server for open-ended questions
+              </li>
+            </ul>
+          </div>
+          <div class="reveal right">
+            <div class="faq open">
+              <button aria-expanded="true">
+                Is Sadi a real person? <span>+</span>
+              </button>
+              <p>
+                No — Sadi is an AI assistant. It can make mistakes, so for
+                anything important you can reach the team.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Does it work without internet access to a server? <span>+</span>
+              </button>
+              <p>
+                Yes. In this demo Sadi runs entirely in your browser; with the
+                Node server running it answers through the backend.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Can I talk to Sadi by voice? <span>+</span>
+              </button>
+              <p>
+                Yes — tap the microphone in a supported browser, and use the
+                speaker icon to hear replies aloud.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Can it place orders? <span>+</span>
+              </button>
+              <p>
+                Sadi recommends plans and sends you to the order form, where you
+                confirm the details yourself.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="cta-band reveal">
+            <span class="eyebrow">READY WHEN YOU ARE</span>
+            <h2>Ready to chat?</h2>
+            <p class="lead">Ask Sadi anything — or browse plans yourself.</p>
+            <div class="actions">
+              <a class="btn" href="plans.html">Browse plans ↗</a
+              ><a class="btn secondary" href="support.html">Help center →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>

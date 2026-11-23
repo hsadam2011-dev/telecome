@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign in — SADAM</title>
+    <meta
+      name="description"
+      content="Sign in or create a Sadam account to manage your plan, bills, offers and devices."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section class="auth">
+        <div class="auth-visual">
+          <div class="orb a"></div>
+          <div class="orb b"></div>
+          <div class="av-content">
+            <span class="eyebrow">CUSTOMER PORTAL</span>
+            <h1>Your network, <span class="gradient">your way.</span></h1>
+            <p>
+              Sign in to track usage, pay bills, grab exclusive offers, watch
+              guides and manage every device — all in one dashboard.
+            </p>
+            <div class="av-cards">
+              <div class="mc"><b>487 Mbps</b><small>Live speed</small></div>
+              <div class="mc"><b>62%</b><small>Data used</small></div>
+              <div class="mc">
+                <b>★ 2 months free</b><small>Offer for you</small>
+              </div>
+            </div>
+            <div class="av-quote">
+              <p>“Paying my bill and finding offers takes seconds now.”</p>
+              <small>Sarah M. · home customer</small>
+            </div>
+          </div>
+        </div>
+        <div class="auth-panel">
+          <div class="auth-box">
+            <div class="auth-tabs" role="tablist">
+              <button class="on" data-tab="signin" role="tab">Sign in</button
+              ><button data-tab="signup" role="tab">Create account</button
+              ><span class="tabline"></span>
+            </div>
+            <h2 id="authTitle">Welcome back</h2>
+            <p class="sub" id="authSub">Sign in to open your dashboard.</p>
+            <div id="authSigned" hidden>
+              <div class="actions" style="margin-top: 0">
+                <button class="btn" id="goDash">Open dashboard ↗</button
+                ><button class="btn secondary" id="outBtn">Sign out</button>
+              </div>
+            </div>
+            <form id="formSignin" novalidate>
+              <div class="afield">
+                <label for="siEmail">Email</label
+                ><input
+                  id="siEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="afield">
+                <label for="siPw">Password</label
+                ><input
+                  id="siPw"
+                  name="password"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Your password"
+                  required
+                /><button type="button" class="eye">Show</button>
+              </div>
+              <div class="rowx">
+                <label
+                  ><input type="checkbox" name="remember" /> Remember me</label
+                ><a href="#" id="forgot" class="tag">Forgot password?</a>
+              </div>
+              <button
+                class="btn"
+                type="submit"
+                style="width: 100%; justify-content: center"
+              >
+                Sign in ↗
+              </button>
+              <p class="msgbox" role="status" aria-live="polite"></p>
+              <div class="divider2">or</div>
+              <button
+                class="btn secondary"
+                type="button"
+                data-demo
+                style="width: 100%; justify-content: center"
+              >
+                ✦ Try the demo account
+              </button>
+              <p class="demo-note" id="demoNote">
+                <b>Demo login:</b> demo@sadam.com / Demo@1234<br /><em></em>
+              </p>
+              <p
+                class="muted center"
+                style="font-size: 0.88rem; margin-top: 16px"
+              >
+                New to Sadam?
+                <a href="#" data-go="signup" class="tag">Create an account</a>
+              </p>
+            </form>
+            <form id="formSignup" hidden novalidate>
+              <div class="afield">
+                <label for="suName">Full name</label
+                ><input
+                  id="suName"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+              <div class="afield">
+                <label for="suEmail">Email</label
+                ><input
+                  id="suEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="afield">
+                <label for="suPhone"
+                  >Phone <span class="muted">(optional)</span></label
+                ><input
+                  id="suPhone"
+                  name="phone"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="0708405090"
+                />
+              </div>
+              <div class="afield">
+                <label for="suPw">Password</label
+                ><input
+                  id="suPw"
+                  name="password"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="At least 8 characters"
+                  required
+                /><button type="button" class="eye">Show</button>
+              </div>
+              <div class="strength"><span></span></div>
+              <div style="display: flex; justify-content: space-between">
+                <ul class="rules">
+                  <li data-r="len">8+ characters</li>
+                  <li data-r="case">Upper &amp; lower</li>
+                  <li data-r="num">A number</li>
+                  <li data-r="sym">A symbol</li>
+                </ul>
+                <small id="strengthLbl" class="muted"></small>
+              </div>
+              <div class="afield">
+                <label for="suConf">Confirm password</label
+                ><input
+                  id="suConf"
+                  name="confirm"
+                  type="password"
+                  autocomplete="new-password"
+                  placeholder="Repeat your password"
+                  required
+                />
+              </div>
+              <div class="rowx">
+                <label
+                  ><input type="checkbox" name="terms" /> I agree to the
+                  <a class="tag" href="terms.html" target="_blank">Terms</a>
+                  &amp;
+                  <a class="tag" href="privacy.html" target="_blank"
+                    >Privacy</a
+                  ></label
+                >
+              </div>
+              <button
+                class="btn"
+                type="submit"
+                style="width: 100%; justify-content: center"
+              >
+                Create account ↗
+              </button>
+              <p class="msgbox" role="status" aria-live="polite"></p>
+              <p
+                class="muted center"
+                style="font-size: 0.88rem; margin-top: 16px"
+              >
+                Already a customer?
+                <a href="#" data-go="signin" class="tag">Sign in</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+    <script>
+      (function () {
+        const Auth = window.SadamAuth,
+          UI = window.SadamUI;
+        const $ = (s, r = document) => r.querySelector(s),
+          $$ = (s, r = document) => [...r.querySelectorAll(s)];
+        const qs = new URLSearchParams(location.search);
+        const next = Auth.safeNext(qs.get("next") || "dashboard.html");
+        const tabs = $(".auth-tabs"),
+          fIn = $("#formSignin"),
+          fUp = $("#formSignup"),
+          signed = $("#authSigned");
+
+        function show(which) {
+          const up = which === "signup";
+          tabs.classList.toggle("up", up);
+          $$("button", tabs).forEach((b) =>
+            b.classList.toggle("on", (b.dataset.tab === "signup") === up),
+          );
+          fIn.hidden = up;
+          fUp.hidden = !up;
+          const f = up ? fUp : fIn;
+          f.classList.remove("pane");
+          void f.offsetWidth;
+          f.classList.add("pane");
+          $("#authTitle").textContent = up
+            ? "Create your account"
+            : "Welcome back";
+          $("#authSub").textContent = up
+            ? "Join Sadam to manage your plan, bills, offers and devices."
+            : "Sign in to open your dashboard.";
+          $$(".msgbox").forEach((m) => {
+            m.textContent = "";
+            m.className = "msgbox";
+          });
+          history.replaceState(
+            null,
+            "",
+            location.pathname +
+              (up ? "?tab=signup" : "") +
+              (qs.get("next")
+                ? (up ? "&" : "?") + "next=" + qs.get("next")
+                : ""),
+          );
+        }
+        $$("button", tabs).forEach(
+          (b) => (b.onclick = () => show(b.dataset.tab)),
+        );
+        $$("[data-go]").forEach(
+          (a) =>
+            (a.onclick = (e) => {
+              e.preventDefault();
+              show(a.dataset.go);
+            }),
+        );
+        show(qs.get("tab") === "signup" ? "signup" : "signin");
+
+        /* show/hide password */
+        $$(".eye").forEach(
+          (b) =>
+            (b.onclick = () => {
+              const i = b.parentElement.querySelector("input");
+              const t = i.type === "password";
+              i.type = t ? "text" : "password";
+              b.textContent = t ? "Hide" : "Show";
+            }),
+        );
+
+        /* password strength */
+        const pw = $("#suPw"),
+          rules = {
+            len: (v) => v.length >= 8,
+            case: (v) => /[a-z]/.test(v) && /[A-Z]/.test(v),
+            num: (v) => /\d/.test(v),
+            sym: (v) => /[^A-Za-z0-9]/.test(v),
+          };
+        pw.addEventListener("input", () => {
+          const v = pw.value;
+          let score = 0;
+          $$(".rules li").forEach((li) => {
+            const ok = rules[li.dataset.r](v);
+            li.classList.toggle("ok", ok);
+            if (ok) score++;
+          });
+          if (v.length >= 12) score++;
+          const bar = $(".strength span");
+          bar.style.width = (v ? Math.max(10, (score / 5) * 100) : 0) + "%";
+          bar.style.background =
+            score <= 1
+              ? "#ff5d73"
+              : score <= 2
+                ? SadamTheme.c
+                : score <= 3
+                  ? SadamTheme.b
+                  : SadamTheme.a;
+          $("#strengthLbl").textContent = v
+            ? ["", "Weak", "Fair", "Good", "Strong", "Excellent"][
+                Math.min(score, 5)
+              ]
+            : "";
+        });
+
+        function msg(form, text, ok) {
+          const m = $(".msgbox", form);
+          m.textContent = text;
+          m.className = "msgbox " + (ok ? "ok" : "err");
+          if (!ok) {
+            form.classList.remove("shake");
+            void form.offsetWidth;
+            form.classList.add("shake");
+          }
+        }
+        function busy(form, on, label) {
+          const b = $("button[type=submit]", form);
+          b.disabled = on;
+          if (on) {
+            b.dataset.l = b.innerHTML;
+            b.innerHTML = '<span class="spin"></span>' + label;
+          } else b.innerHTML = b.dataset.l || b.innerHTML;
+        }
+        const done = (name) => {
+          window.toast && toast("Welcome, " + name.split(" ")[0] + "! 🎉");
+          setTimeout(() => Auth.goto(next), 700);
+        };
+
+        fIn.onsubmit = async (e) => {
+          e.preventDefault();
+          const v = Object.fromEntries(new FormData(fIn).entries());
+          if (!v.email || !v.password)
+            return msg(fIn, "Please enter your email and password.");
+          busy(fIn, true, "Signing in…");
+          const r = await Auth.login(v.email, v.password, fIn.remember.checked);
+          busy(fIn, false);
+          if (!r.ok) return msg(fIn, r.error || "Could not sign in.");
+          msg(fIn, "Signed in — opening your dashboard…", true);
+          done(r.user.name);
+        };
+        fUp.onsubmit = async (e) => {
+          e.preventDefault();
+          const v = Object.fromEntries(new FormData(fUp).entries());
+          if (v.password !== v.confirm)
+            return msg(fUp, "Passwords don't match.");
+          if (!fUp.terms.checked)
+            return msg(fUp, "Please accept the terms to continue.");
+          busy(fUp, true, "Creating account…");
+          const r = await Auth.signup({
+            name: v.name,
+            email: v.email,
+            phone: v.phone,
+            password: v.password,
+          });
+          busy(fUp, false);
+          if (!r.ok) return msg(fUp, r.error || "Could not create account.");
+          msg(fUp, "Account created! Opening your dashboard…", true);
+          UI.confetti();
+          done(r.user.name);
+        };
+
+        /* demo account */
+        $$("[data-demo]").forEach(
+          (b) =>
+            (b.onclick = () => {
+              show("signin");
+              fIn.email.value = "demo@sadam.com";
+              fIn.password.value = "Demo@1234";
+              fIn.requestSubmit();
+            }),
+        );
+
+        /* forgot password */
+        $("#forgot").onclick = (e) => {
+          e.preventDefault();
+          const m = UI.modal({
+            pill: "ACCOUNT",
+            title: "Reset your password",
+            sub: "Enter your email and we'll send a reset link.",
+            html: '<form id="fgForm"><div class="field" style="margin-top:12px">Email<input type="email" name="email" required placeholder="you@example.com" /></div><p class="form-status" id="fgSt"></p></form>',
+            actions: [
+              {
+                label: "Send reset link",
+                close: false,
+                onClick: () => $("#fgForm", m.el).requestSubmit(),
+              },
+              { label: "Cancel", kind: "secondary" },
+            ],
+          });
+          $("#fgForm", m.el).onsubmit = async (ev) => {
+            ev.preventDefault();
+            const r = await Auth.forgot(new FormData(ev.target).get("email"));
+            const s = $("#fgSt", m.el);
+            s.className = "form-status " + (r.ok ? "ok" : "err");
+            s.textContent = r.message || r.error;
+          };
+        };
+
+        /* rotating testimonial */
+        const q = [
+          [
+            "“Paying my bill and finding offers takes seconds now.”",
+            "Sarah M. · home customer",
+          ],
+          [
+            "“The usage heatmap helped us cut our evening peak.”",
+            "Daniel R. · small business",
+          ],
+          [
+            "“I fixed my Wi-Fi from the dashboard in two minutes.”",
+            "Alex T. · creator",
+          ],
+        ];
+        let qi = 0;
+        const qb = $(".av-quote");
+        setInterval(() => {
+          qb.style.opacity = 0;
+          setTimeout(() => {
+            qi = (qi + 1) % q.length;
+            qb.innerHTML =
+              "<p>" + q[qi][0] + "</p><small>" + q[qi][1] + "</small>";
+            qb.style.opacity = 1;
+          }, 350);
+        }, 5000);
+
+        /* already signed in? */
+        Auth.me().then((u) => {
+          if (!u) return;
+          fIn.hidden = fUp.hidden = true;
+          tabs.hidden = true;
+          signed.hidden = false;
+          $("#authTitle").textContent = "You're signed in";
+          $("#authSub").textContent = u.name + " · " + u.email;
+          $("#goDash").onclick = () => Auth.goto(next);
+          $("#outBtn").onclick = async () => {
+            await Auth.logout();
+            location.reload();
+          };
+        });
+        const d = $("#demoNote");
+        if (d)
+          Auth.detect().then(
+            (m) =>
+              (d.querySelector("em").textContent =
+                m === "server"
+                  ? "Connected to the Sadam server — accounts are stored there."
+                  : "Demo mode — accounts are stored in this browser only."),
+          );
+      })();
+    </script>
+  </body>
+</html>

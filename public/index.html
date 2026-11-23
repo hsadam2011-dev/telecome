@@ -1,0 +1,1693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SADAM — Connected Beyond Limits</title>
+    <meta
+      name="description"
+      content="Sadam telecom: 5G, fiber, enterprise connectivity and next-generation networks."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section id="home" class="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="signal" aria-hidden="true">
+          <i></i><i></i><i></i><b>⌁</b>
+        </div>
+        <div class="wrap">
+          <span class="eyebrow">● THE FUTURE IS CONNECTED</span>
+          <h1>BEYOND<br /><span class="gradient">CONNECTION.</span></h1>
+          <div class="rotator">Built for <span id="rot">speed.</span></div>
+          <p class="lead">
+            Powering the way the world connects. Ultra-fast 5G, intelligent
+            fiber networks, and limitless possibilities — built for what's next.
+          </p>
+          <div class="actions">
+            <a class="btn" href="plans.html">Explore Our Plans ↗</a
+            ><a class="btn secondary" href="about.html">Discover Sadam →</a>
+          </div>
+          <div class="status-pill" id="statusPill">
+            <b></b><span>Checking network status…</span>
+          </div>
+          <div class="hero-bottom">
+            <div>
+              <strong data-count="99.9" data-suffix="%">99.9%</strong
+              ><span>Network uptime target</span>
+            </div>
+            <div>
+              <strong data-count="120" data-suffix="+">120+</strong
+              ><span>Connected cities*</span>
+            </div>
+            <div>
+              <strong data-count="24" data-suffix="/7">24/7</strong
+              ><span>Support availability*</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>5G STANDALONE</span><span>FIBER TO THE HOME</span
+          ><span>SD-WAN</span><span>EDGE COMPUTING</span><span>NB-IoT</span
+          ><span>CLOUD CONNECT</span><span>ZERO TRUST</span><span>WI-FI 6E</span
+          ><span>NETWORK SLICING</span><span>DDoS PROTECTION</span
+          ><span>5G STANDALONE</span><span>FIBER TO THE HOME</span
+          ><span>SD-WAN</span><span>EDGE COMPUTING</span><span>NB-IoT</span
+          ><span>CLOUD CONNECT</span><span>ZERO TRUST</span><span>WI-FI 6E</span
+          ><span>NETWORK SLICING</span><span>DDoS PROTECTION</span>
+        </div>
+      </div>
+
+      <div class="wave" aria-hidden="true">
+        <svg viewBox="0 0 2400 70" preserveAspectRatio="none">
+          <path
+            d="M0 35 Q150 0 300 35 T600 35 T900 35 T1200 35 T1500 35 T1800 35 T2100 35 T2400 35 V70 H0Z"
+            fill="#070a12"
+          /></svg
+        ><svg viewBox="0 0 2400 70" preserveAspectRatio="none">
+          <path
+            d="M0 35 Q150 0 300 35 T600 35 T900 35 T1200 35 T1500 35 T1800 35 T2100 35 T2400 35 V70 H0Z"
+            fill="#101a30"
+          />
+        </svg>
+      </div>
+      <section class="section" id="ai">
+        <div class="orb a"></div>
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">NEW · AI ASSISTANT</span>
+            <h2>
+              Meet <span class="gradient">Sadi</span>, your 24/7 AI assistant.
+            </h2>
+            <p>
+              Ask in plain words. Sadi recommends the right plan, checks
+              coverage in your city, walks you through fixing slow internet,
+              tracks your order — and hands you to a real person whenever you
+              want one.
+            </p>
+            <ul class="features">
+              <li>Plan finder &amp; budget-based recommendations</li>
+              <li>Instant coverage checks for your city</li>
+              <li>Step-by-step troubleshooting</li>
+              <li>Order tracking by reference</li>
+              <li>Voice input and read-aloud replies</li>
+            </ul>
+            <form id="aiAsk" class="checker">
+              <input
+                placeholder="Ask Sadi anything… e.g. cheapest 5G plan"
+                aria-label="Ask Sadi"
+              /><button class="btn" type="submit">Ask ✦</button>
+            </form>
+            <div class="chips">
+              <button class="chip" data-assistant="Find me a plan">
+                Find me a plan</button
+              ><button
+                class="chip"
+                data-assistant="Is Sadam available in Kabul?"
+              >
+                Coverage in Kabul</button
+              ><button class="chip" data-assistant="My internet is slow">
+                Slow internet</button
+              ><button class="chip" data-assistant="Track my order">
+                Track order
+              </button>
+            </div>
+            <div class="actions">
+              <button class="btn" data-assistant>Chat with Sadi ✦</button
+              ><a class="btn secondary" href="assistant.html">About Sadi →</a>
+            </div>
+          </div>
+          <div class="reveal right">
+            <div class="card glowborder" style="padding: 18px">
+              <div
+                class="sadi-head"
+                style="border-radius: 16px; margin-bottom: 14px"
+              >
+                <div class="sadi-av">✦</div>
+                <div><b>Sadi</b><small>AI assistant · online</small></div>
+              </div>
+              <div class="demo-chat" id="demoChat">
+                <div class="msg user">
+                  Hi! I need internet for my family of four — what do you
+                  recommend?
+                </div>
+                <div class="msg bot">
+                  For 3–5 people I'd suggest <b>Accelerate</b>: up to 300 Mbps
+                  with a Wi-Fi 6 router for <b>$39/month</b>. It's our most
+                  popular home plan. 🚀
+                </div>
+                <div class="msg user">Is it available in Kabul?</div>
+                <div class="msg bot">
+                  Yes — <b>Kabul</b> has both <b>5G</b> and <b>fiber</b> live.
+                  You can order today and self-install in minutes.
+                </div>
+                <div class="msg user">Great, how do I order?</div>
+                <div class="msg bot">
+                  Tap <b>Choose</b> on the plan card and I'll take you straight
+                  to the order form. Need a person? I can arrange a callback
+                  anytime.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="trust">
+        <div class="wrap center reveal">
+          <span class="eyebrow">DESIGNED FOR EVERY CONNECTION</span>
+          <h2>
+            One network. <span class="gradient">Infinite potential.</span>
+          </h2>
+          <p class="lead">
+            From your home office to your global operations, our connectivity
+            solutions grow with your ambitions.
+          </p>
+          <div class="grid g4">
+            <a class="card reveal tilt" href="5g.html"
+              ><div class="stat gradient">5G</div>
+              <p>Next-gen wireless</p></a
+            >
+            <a class="card reveal tilt" href="fiber.html"
+              ><div class="stat gradient">Fiber</div>
+              <p>High-speed broadband</p></a
+            >
+            <a class="card reveal tilt" href="iot.html"
+              ><div class="stat gradient">IoT</div>
+              <p>Smart connectivity</p></a
+            >
+            <a class="card reveal tilt" href="cloud.html"
+              ><div class="stat gradient">Cloud</div>
+              <p>Business-ready solutions</p></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="about">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">WHO WE ARE</span>
+            <h2>
+              Building a world without <span class="gradient">boundaries.</span>
+            </h2>
+            <p>
+              At Sadam, we believe powerful connections create extraordinary
+              opportunities. We're a forward-looking telecommunications brand
+              focused on bringing people, ideas, and businesses closer together.
+            </p>
+            <p>
+              Our vision combines resilient infrastructure, thoughtful
+              innovation, and customer-first service.
+            </p>
+            <div class="actions">
+              <a class="btn" href="about.html">About Sadam ↗</a
+              ><a class="btn secondary" href="about.html#vision"
+                >Our Vision →</a
+              >
+            </div>
+          </div>
+          <div class="photo-wrap reveal right">
+            <img
+              class="photo"
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000&q=85"
+              alt="Team collaborating around technology"
+            />
+            <div class="float-badge">
+              <strong>2M+</strong><span>Connections powered*</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WHAT WE OFFER</span>
+            <h2>
+              Everything you need to <span class="gradient">stay ahead.</span>
+            </h2>
+            <p class="lead">
+              Powerful connectivity services tailored to the way you live, work,
+              and grow.
+            </p>
+          </div>
+          <div class="grid g3">
+            <a class="card reveal tilt" href="5g.html"
+              ><div class="icon">⌁</div>
+
+              <h3>5G Mobile Network</h3>
+              <p>
+                Low-latency wireless experiences for streaming, gaming, and
+                everyday life.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            ><a class="card reveal tilt" href="fiber.html"
+              ><div class="icon">◉</div>
+              <h3>Fiber Internet</h3>
+              <p>
+                Reliable, high-capacity internet designed for connected homes
+                and teams.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            ><a class="card reveal tilt" href="business.html"
+              ><div class="icon">▣</div>
+              <h3>Business Solutions</h3>
+              <p>
+                Flexible connectivity, private networking, and scalable business
+                services.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            ><a class="card reveal tilt" href="cloud.html"
+              ><div class="icon">☁</div>
+              <h3>Cloud Connectivity</h3>
+              <p>
+                Secure routes between your teams, applications, and cloud
+                workloads.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            ><a class="card reveal tilt" href="iot.html"
+              ><div class="icon">◎</div>
+              <h3>Smart IoT</h3>
+              <p>
+                Connect devices, monitor operations, and unlock smarter
+                automation.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            ><a class="card reveal tilt" href="security.html"
+              ><div class="icon">◇</div>
+              <h3>Network Security</h3>
+              <p>
+                Layered protection and resilient connectivity for modern digital
+                operations.
+              </p>
+              <span class="tag">Learn more ↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="network">
+        <div class="wrap split">
+          <img
+            class="photo reveal left"
+            loading="lazy"
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000&q=85"
+            alt="Advanced network hardware"
+          />
+          <div class="reveal right">
+            <span class="eyebrow">BUILT FOR PERFORMANCE</span>
+            <h2>
+              Speed that keeps up with <span class="gradient">your world.</span>
+            </h2>
+            <p>
+              Our next-generation network architecture is designed to make every
+              moment feel instant. Explore the capabilities of our sample
+              service tiers.
+            </p>
+            <div>
+              <strong>Fiber speed tier — up to 1 Gbps</strong>
+              <div class="progress"><span data-w="95"></span></div>
+              <strong>5G speed tier — varies by coverage</strong>
+              <div class="progress"><span data-w="78"></span></div>
+              <strong>Network availability goal</strong>
+              <div class="progress"><span data-w="99"></span></div>
+            </div>
+            <small class="muted"
+              >Illustrative capabilities, not verified live performance
+              measurements.</small
+            >
+            <div class="actions">
+              <a class="btn secondary" href="network.html"
+                >Live network status →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="counters reveal">
+            <div>
+              <div class="stat gradient" data-count="2" data-suffix="M+">
+                2M+
+              </div>
+              <p>Connections*</p>
+            </div>
+            <div>
+              <div class="stat gradient" data-count="120" data-suffix="+">
+                120+
+              </div>
+              <p>Cities*</p>
+            </div>
+            <div>
+              <div class="stat gradient" data-count="98" data-suffix="%">
+                98%
+              </div>
+              <p>Customer satisfaction*</p>
+            </div>
+            <div>
+              <div class="stat gradient" data-count="15" data-suffix="ms">
+                15ms
+              </div>
+              <p>Median latency*</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="speedtest">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">TRY IT NOW</span>
+            <h2>Test your <span class="gradient">connection.</span></h2>
+            <p>
+              This live test is served by the Sadam backend. It measures
+              latency, download and upload between your device and this server —
+              handy for checking your own connection.
+            </p>
+            <small class="muted"
+              >When running locally the result reflects your computer's
+              connection to localhost, so numbers will be very high.</small
+            >
+          </div>
+          <div class="card speed reveal right">
+            <div class="gauge">
+              <svg width="240" height="240" viewBox="0 0 240 240">
+                <defs>
+                  <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" style="stop-color: var(--a)" />
+                    <stop offset="1" style="stop-color: var(--b)" />
+                  </linearGradient>
+                </defs>
+                <circle class="bg" cx="120" cy="120" r="110" />
+                <circle class="fg" id="gaugeFg" cx="120" cy="120" r="110" />
+              </svg>
+              <div class="val">
+                <b id="gaugeVal">0</b
+                ><small>Mbps · <span id="gaugePhase">Ready</span></small>
+              </div>
+            </div>
+            <div class="speed-stats">
+              <div><b id="rPing">—</b><span>Ping</span></div>
+              <div><b id="rDown">—</b><span>Download</span></div>
+              <div><b id="rUp">—</b><span>Upload</span></div>
+            </div>
+            <button class="btn" id="speedStart">Start speed test</button>
+            <p class="muted" style="font-size: 0.8rem; margin: 10px 0 0">
+              Jitter: <span id="rJitter">—</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="plans">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">SIMPLE, FLEXIBLE PLANS</span>
+            <h2>Your connection. <span class="gradient">Your choice.</span></h2>
+            <p class="lead">
+              Illustrative pricing for this website demo. Contact us to
+              configure real plans and availability.
+            </p>
+          </div>
+          <div class="grid g3">
+            <article class="card reveal tilt">
+              <span class="pill">STARTER</span>
+              <h3>Connect</h3>
+              <p>For browsing, messaging, and daily essentials.</p>
+              <div class="price">$19<small>/month*</small></div>
+              <ul class="features">
+                <li>Up to 50 Mbps</li>
+                <li>Unlimited browsing*</li>
+                <li>Standard support</li>
+                <li>Easy setup</li>
+              </ul>
+              <a class="btn secondary" href="plans.html?plan=fiber-connect"
+                >Choose Connect →</a
+              >
+            </article>
+            <article class="card featured reveal tilt">
+              <span class="pill">POPULAR</span>
+              <h3>Accelerate</h3>
+              <p>For connected households and creators.</p>
+              <div class="price">$39<small>/month*</small></div>
+              <ul class="features">
+                <li>Up to 300 Mbps</li>
+                <li>Unlimited browsing*</li>
+                <li>Priority support</li>
+                <li>Enhanced Wi-Fi</li>
+              </ul>
+              <a class="btn" href="plans.html?plan=fiber-accelerate"
+                >Choose Accelerate →</a
+              >
+            </article>
+            <article class="card reveal tilt">
+              <span class="pill">PREMIUM</span>
+              <h3>Unleashed</h3>
+              <p>For power users and high-demand setups.</p>
+              <div class="price">$69<small>/month*</small></div>
+              <ul class="features">
+                <li>Up to 1 Gbps</li>
+                <li>Unlimited browsing*</li>
+                <li>Premium support</li>
+                <li>Advanced router options</li>
+              </ul>
+              <a class="btn secondary" href="plans.html?plan=fiber-unleashed"
+                >Choose Unleashed →</a
+              >
+            </article>
+          </div>
+          <p class="muted center" style="font-size: 0.8rem; margin-top: 24px">
+            *All prices, benefits, coverage and statistics are placeholder demo
+            content. <a class="tag" href="plans.html">Compare all plans ↗</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section band" id="compare">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">HOW WE COMPARE</span>
+            <h2>Performance that <span class="gradient">stands out.</span></h2>
+            <p class="lead">
+              Illustrative comparison data served by the Sadam API.
+            </p>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal">
+              <h3>Peak speed comparison</h3>
+              <p>Typical Mbps by connection type</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="speed"
+                  aria-label="Peak speed comparison"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Service quality index</h3>
+              <p>Illustrative score across six dimensions</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="quality"
+                  aria-label="Service quality index"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="calc">
+        <div class="orb b"></div>
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">COST &amp; SPEED CALCULATOR</span>
+            <h2>
+              How much speed do you <span class="gradient">really need?</span>
+            </h2>
+            <p class="lead">
+              Move the sliders — we'll estimate your bandwidth and suggest a
+              plan.
+            </p>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal left">
+              <div class="range">
+                <label>People at home <b id="vPeople">4</b></label
+                ><input
+                  type="range"
+                  id="cPeople"
+                  min="1"
+                  max="10"
+                  value="4"
+                  aria-label="People at home"
+                />
+              </div>
+              <div class="range">
+                <label>Connected devices <b id="vDevices">12</b></label
+                ><input
+                  type="range"
+                  id="cDevices"
+                  min="1"
+                  max="40"
+                  value="12"
+                  aria-label="Devices"
+                />
+              </div>
+              <div class="range">
+                <label>Streaming per person / day <b id="vStream">3 h</b></label
+                ><input
+                  type="range"
+                  id="cStream"
+                  min="0"
+                  max="10"
+                  value="3"
+                  aria-label="Streaming hours"
+                />
+              </div>
+              <div class="toggle-row">
+                <button class="chip on" data-t="game">🎮 Online gaming</button
+                ><button class="chip on" data-t="wfh">💼 Work from home</button>
+              </div>
+              <button
+                class="btn secondary"
+                data-modal="finder"
+                style="margin-top: 12px"
+              >
+                ◈ Take the 3-question plan finder
+              </button>
+            </div>
+            <div class="card reveal right">
+              <span class="eyebrow">YOU NEED ABOUT</span>
+              <div class="bignum">
+                <span id="cMbps">0</span>
+                <small style="font-size: 1rem; color: var(--muted)">Mbps</small>
+              </div>
+              <div class="meter"><span id="cMeter"></span></div>
+              <p style="margin: 6px 0 0">
+                Recommended: <span id="cPlan"></span>
+              </p>
+              <div class="chartbox" style="height: 230px; margin-top: 10px">
+                <canvas id="cChart" aria-label="Estimated usage split"></canvas>
+              </div>
+              <div class="actions" style="margin-top: 14px">
+                <a id="cLink" class="btn" href="plans.html">Order this plan ↗</a
+                ><button
+                  id="cDetails"
+                  class="btn secondary"
+                  data-details="fiber-accelerate"
+                >
+                  Plan details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="devices">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">DEVICES &amp; ACCESSORIES</span>
+            <h2>
+              Gear that makes it <span class="gradient">effortless.</span>
+            </h2>
+            <p class="lead">
+              Routers, mesh, hotspots and eSIM — tap a card for specs.
+            </p>
+          </div>
+          <div class="grid g4" id="deviceGrid"></div>
+        </div>
+      </section>
+      <section class="section" id="coverage">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WHERE WE CONNECT</span>
+            <h2>A network that <span class="gradient">goes further.</span></h2>
+            <p class="lead">
+              Check demo coverage by city. Map markers are illustrative.
+            </p>
+          </div>
+          <div class="map reveal">
+            <svg
+              class="lines"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d="M24 28 Q33 30 42 46" />
+              <path d="M42 46 Q55 30 65 30" />
+              <path d="M65 30 Q74 44 75 62" />
+              <path d="M42 46 Q30 52 18 55" />
+              <path d="M18 55 Q45 80 75 62" />
+              <path d="M24 28 Q45 10 65 30" />
+            </svg>
+            <div class="map-points">
+              <i class="dot" style="top: 28%; left: 24%"></i
+              ><i
+                class="dot"
+                style="top: 46%; left: 42%; animation-delay: 0.4s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 30%; left: 65%; animation-delay: 0.8s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 62%; left: 75%; animation-delay: 1.2s"
+              ></i
+              ><i
+                class="dot"
+                style="top: 55%; left: 18%; animation-delay: 1.6s"
+              ></i>
+            </div>
+            <div class="card">
+              <span class="eyebrow">CHECK AVAILABILITY</span>
+              <h3>Connected wherever life takes you.</h3>
+              <form class="checker" id="coverageForm">
+                <input
+                  placeholder="Type a city, e.g. Kabul"
+                  aria-label="City"
+                /><button class="btn" type="submit">Check ↗</button>
+              </form>
+              <div id="coverageOut"></div>
+              <p style="margin: 14px 0 0">
+                <a class="tag" href="coverage.html"
+                  >Open full coverage page ↗</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="insights">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">NETWORK INTELLIGENCE</span>
+            <h2>Progress you can <span class="gradient">visualize.</span></h2>
+            <p class="lead">
+              Interactive sample analytics showing how a growing network might
+              perform. All chart data is fictional.
+            </p>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal">
+              <h3>Illustrative network growth</h3>
+              <p>Connected endpoints (thousands)</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="growth"
+                  aria-label="Illustrative network growth"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Sample traffic distribution</h3>
+              <p>Estimated usage mix by service</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="traffic"
+                  aria-label="Sample traffic distribution"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Latency comparison</h3>
+              <p>Round-trip time in ms — lower is better</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="latency"
+                  aria-label="Latency comparison"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Connected devices</h3>
+              <p>Share of devices by category</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="devices"
+                  aria-label="Connected devices"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Daily traffic pattern</h3>
+              <p>Relative load across 24 hours</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="hourly"
+                  aria-label="Daily traffic pattern"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Customers by region</h3>
+              <p>Thousands of connected customers</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="regions"
+                  aria-label="Customers by region"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Coverage growth</h3>
+              <p>Percentage of population / homes reached</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="coverage"
+                  aria-label="Coverage growth"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Customer satisfaction</h3>
+              <p>Quarterly score against target</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="satisfaction"
+                  aria-label="Customer satisfaction"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="center" style="margin-top: 34px">
+            <a class="btn secondary" href="network.html"
+              >See live network dashboard →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="app">
+        <div class="wrap split">
+          <div class="reveal left" style="position: relative; padding: 20px 0">
+            <div class="phone">
+              <div class="ph-h">Good evening 👋</div>
+              <div class="usage">
+                <svg width="150" height="150" viewBox="0 0 150 150">
+                  <circle class="bg" cx="75" cy="75" r="60" />
+                  <circle class="fg" cx="75" cy="75" r="60" /></svg
+                ><b>62<small>37 GB used</small></b>
+              </div>
+              <div class="mini" style="animation-delay: 0.9s">
+                <span>Speed</span><b>487 Mbps</b>
+              </div>
+              <div class="mini" style="animation-delay: 1.2s">
+                <span>Devices online</span><b>12</b>
+              </div>
+              <div class="mini" style="animation-delay: 1.5s">
+                <span>Next bill</span><b>$39 · 12 Nov</b>
+              </div>
+            </div>
+            <div class="fchip" style="top: 12%; left: -2%">
+              ⚡ Speed boost active
+            </div>
+            <div
+              class="fchip"
+              style="bottom: 18%; right: -2%; animation-delay: -2s"
+            >
+              🔒 Secure Wi-Fi on
+            </div>
+          </div>
+          <div class="reveal right">
+            <span class="eyebrow">THE SADAM APP</span>
+            <h2>Your network, <span class="gradient">in your pocket.</span></h2>
+            <p>
+              Check usage, run speed tests, manage Wi-Fi, pause devices for the
+              kids and chat with Sadi — all in one place.
+            </p>
+            <ul class="features">
+              <li>Live usage and speed</li>
+              <li>Wi-Fi name &amp; password control</li>
+              <li>Parental controls and schedules</li>
+              <li>One-tap support with Sadi</li>
+            </ul>
+            <div class="actions">
+              <a
+                class="btn"
+                href="#"
+                onclick="
+                  toast('Demo: App Store link goes here');
+                  return false;
+                "
+                >⬇ App Store</a
+              ><a
+                class="btn secondary"
+                href="#"
+                onclick="
+                  toast('Demo: Google Play link goes here');
+                  return false;
+                "
+                >▶ Google Play</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="why">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WHY SADAM</span>
+            <h2>See how we <span class="gradient">compare.</span></h2>
+            <p class="lead">Illustrative comparison for this concept brand.</p>
+          </div>
+          <div class="table-wrap reveal zoom">
+            <table class="tbl cmp">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>Sadam</th>
+                  <th>Typical ISP</th>
+                  <th>Mobile only</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Symmetric fiber speeds</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>5G + fiber in one account</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>AI assistant 24/7</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Free self-install</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 440ms">✓</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>No long contract</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 440ms">✓</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Wi-Fi 6E router included</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Built-in network security</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 320ms">✕</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Business SLA options</td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 200ms">✓</span>
+                  </td>
+                  <td class="y">
+                    <span class="pop" style="animation-delay: 320ms">✓</span>
+                  </td>
+                  <td class="n">
+                    <span class="pop" style="animation-delay: 440ms">✕</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="how">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">GETTING STARTED</span>
+            <h2>Connected in <span class="gradient">four steps.</span></h2>
+          </div>
+          <div class="steps">
+            <div class="step reveal">
+              <h3>Check coverage</h3>
+              <p>Enter your city or address to see what's available.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Choose a plan</h3>
+              <p>Compare fiber, mobile and business plans side by side.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Order online</h3>
+              <p>Submit your details; we confirm and schedule setup.</p>
+            </div>
+            <div class="step reveal">
+              <h3>Get connected</h3>
+              <p>Self-install or book a technician, then enjoy.</p>
+            </div>
+          </div>
+          <div class="center" style="margin-top: 34px">
+            <a class="btn" href="coverage.html">Start now ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="enterprise">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">SADAM FOR BUSINESS</span>
+            <h2>
+              Enterprise-ready. <span class="gradient">Future-focused.</span>
+            </h2>
+            <p>
+              Give your teams the confidence to do more. From dedicated
+              connectivity to secure network solutions, we design services
+              around your business needs.
+            </p>
+            <div class="grid g2" style="margin-top: 25px">
+              <div>
+                <h3>↗ Scalable</h3>
+                <p>Grow without outgrowing your network.</p>
+              </div>
+              <div>
+                <h3>◈ Secure</h3>
+                <p>Build on a stronger digital foundation.</p>
+              </div>
+              <div>
+                <h3>⌁ Connected</h3>
+                <p>Link offices, teams, and workflows.</p>
+              </div>
+              <div>
+                <h3>◷ Supported</h3>
+                <p>Help when your operations need it.</p>
+              </div>
+            </div>
+            <div class="actions">
+              <a class="btn" href="enterprise.html">Talk to Sales ↗</a
+              ><a class="btn secondary" href="business.html"
+                >Business solutions →</a
+              >
+            </div>
+          </div>
+          <img
+            class="photo reveal right"
+            loading="lazy"
+            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000&q=85"
+            alt="Modern business workspace"
+          />
+        </div>
+      </section>
+
+      <section class="section band" id="sustainability">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">SUSTAINABILITY</span>
+            <h2>
+              A network that's
+              <span class="gradient">kinder to the planet.</span>
+            </h2>
+            <p class="lead">Illustrative targets for this concept brand.</p>
+          </div>
+          <svg width="0" height="0" style="position: absolute">
+            <defs>
+              <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" style="stop-color: var(--a)" />
+                <stop offset="1" style="stop-color: var(--b)" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="rings center">
+            <div class="reveal">
+              <div class="ring" data-pct="82">
+                <svg width="150" height="150" viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="52" />
+                  <circle class="fg" cx="60" cy="60" r="52" /></svg
+                ><b>0%</b>
+              </div>
+              <h3>Renewable energy</h3>
+              <p>Network sites powered by renewables.</p>
+            </div>
+            <div class="reveal">
+              <div class="ring" data-pct="76">
+                <svg width="150" height="150" viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="52" />
+                  <circle class="fg" cx="60" cy="60" r="52" /></svg
+                ><b>0%</b>
+              </div>
+              <h3>Router recycling</h3>
+              <p>Returned devices refurbished or recycled.</p>
+            </div>
+            <div class="reveal">
+              <div class="ring" data-pct="41">
+                <svg width="150" height="150" viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="52" />
+                  <circle class="fg" cx="60" cy="60" r="52" /></svg
+                ><b>0%</b>
+              </div>
+              <h3>Carbon reduction</h3>
+              <p>Cut in emissions since 2020.</p>
+            </div>
+            <div class="reveal">
+              <div class="ring" data-pct="93">
+                <svg width="150" height="150" viewBox="0 0 120 120">
+                  <circle class="bg" cx="60" cy="60" r="52" />
+                  <circle class="fg" cx="60" cy="60" r="52" /></svg
+                ><b>0%</b>
+              </div>
+              <h3>Network efficiency</h3>
+              <p>Energy-efficient radio and fiber gear.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="innovation">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WHAT'S NEXT</span>
+            <h2>Innovation is in <span class="gradient">our DNA.</span></h2>
+            <p class="lead">
+              Explore the technologies shaping a smarter, more connected future.
+            </p>
+          </div>
+          <div class="grid g3">
+            <a class="card imgcard reveal tilt" href="innovation-iot.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80"
+                  alt="Intelligent IoT"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">01 / AUTOMATION</span>
+                <h3>Intelligent IoT</h3>
+                <p>Networks that connect machines, sensors, and decisions.</p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a
+              class="card imgcard reveal tilt"
+              href="innovation-immersive.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=800&q=80"
+                  alt="Immersive Connectivity"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">02 / EXPERIENCES</span>
+                <h3>Immersive Connectivity</h3>
+                <p>
+                  Low-latency possibilities for next-generation experiences.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a class="card imgcard reveal tilt" href="innovation-edge.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80"
+                  alt="Edge Computing"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">03 / INFRASTRUCTURE</span>
+                <h3>Edge Computing</h3>
+                <p>
+                  Bringing compute and connectivity closer to where it's needed.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="orb b"></div>
+        <div class="wrap split">
+          <div class="collage reveal left">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&q=80"
+              alt="Connected devices"
+            /><img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80"
+              alt="Remote work"
+            /><img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80"
+              alt="Smart city"
+            />
+          </div>
+          <div class="reveal right">
+            <span class="eyebrow">THE SADAM EXPERIENCE</span>
+            <h2>
+              Connection that <span class="gradient">feels effortless.</span>
+            </h2>
+            <p>
+              From the first call to the thousandth video meeting, Sadam is
+              designed to disappear into the background — fast, steady and
+              secure — so you can focus on what matters.
+            </p>
+            <ul class="features">
+              <li>Self-install in minutes</li>
+              <li>One app for plans, usage and support</li>
+              <li>Wi-Fi 6 routers that cover your whole home</li>
+              <li>Friendly support, 24/7</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="plans.html">See plans ↗</a
+              ><a class="btn secondary" href="coverage.html"
+                >Check coverage →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section band" id="gallery">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">GALLERY</span>
+            <h2>Life on the <span class="gradient">Sadam network.</span></h2>
+            <p class="lead">Click any image to enlarge.</p>
+          </div>
+          <div class="gallery">
+            <figure class="reveal zoom tall">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=900&q=80"
+                alt="Smart cities"
+              />
+              <figcaption>Smart cities</figcaption>
+            </figure>
+            <figure class="reveal zoom wide">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80"
+                alt="Network hardware"
+              />
+              <figcaption>Network hardware</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900&q=80"
+                alt="Immersive tech"
+              />
+              <figcaption>Immersive tech</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=80"
+                alt="Our people"
+              />
+              <figcaption>Our people</figcaption>
+            </figure>
+            <figure class="reveal zoom wide">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900&q=80"
+                alt="Core network"
+              />
+              <figcaption>Core network</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=900&q=80"
+                alt="Automation"
+              />
+              <figcaption>Automation</figcaption>
+            </figure>
+            <figure class="reveal zoom">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=900&q=80"
+                alt="Home offices"
+              />
+              <figcaption>Home offices</figcaption>
+            </figure>
+            <figure class="reveal zoom wide">
+              <img
+                loading="lazy"
+                src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80"
+                alt="Security operations"
+              />
+              <figcaption>Security operations</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section band" id="mission">
+        <div class="wrap split">
+          <img
+            class="photo reveal left"
+            loading="lazy"
+            src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=85"
+            alt="Collaborative team meeting"
+          />
+          <div class="reveal right">
+            <span class="eyebrow">OUR PURPOSE</span>
+            <h2>
+              Technology with a <span class="gradient">human purpose.</span>
+            </h2>
+            <p>
+              Connectivity is about more than bandwidth. It's about education,
+              opportunity, collaboration, and belonging.
+            </p>
+            <div class="card" style="margin-top: 25px">
+              <h3>Our mission</h3>
+              <p>
+                Make powerful digital experiences more accessible, intuitive,
+                and dependable for everyone.
+              </p>
+            </div>
+            <div class="card" style="margin-top: 14px">
+              <h3>Our vision</h3>
+              <p>A world where distance never limits potential.</p>
+            </div>
+            <div class="actions">
+              <a class="btn secondary" href="about.html#vision"
+                >Read our story →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stories">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">COMMUNITY VOICES</span>
+            <h2>Built around <span class="gradient">real needs.</span></h2>
+            <p class="lead">
+              Example customer stories for layout demonstration; replace with
+              approved real testimonials.
+            </p>
+          </div>
+          <div class="slider reveal">
+            <div class="slides">
+              <div class="slide">
+                <div class="card">
+                  <div class="tag">★★★★★</div>
+                  <p class="quote">
+                    “A reliable connection makes remote collaboration feel
+                    effortless.”
+                  </p>
+                  <div class="person">
+                    <img
+                      class="avatar"
+                      loading="lazy"
+                      src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=75"
+                      alt="Sample profile"
+                    />
+                    <div>
+                      <b>Sarah M.</b><br /><small>Sample home user</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slide">
+                <div class="card">
+                  <div class="tag">★★★★★</div>
+                  <p class="quote">
+                    “Our teams need technology that can grow as fast as we do.”
+                  </p>
+                  <div class="person">
+                    <img
+                      class="avatar"
+                      loading="lazy"
+                      src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=75"
+                      alt="Sample profile"
+                    />
+                    <div>
+                      <b>Daniel R.</b><br /><small
+                        >Sample business customer</small
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="slide">
+                <div class="card">
+                  <div class="tag">★★★★★</div>
+                  <p class="quote">
+                    “Fast, simple connectivity opens the door to better digital
+                    experiences.”
+                  </p>
+                  <div class="person">
+                    <img
+                      class="avatar"
+                      loading="lazy"
+                      src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=75"
+                      alt="Sample profile"
+                    />
+                    <div><b>Alex T.</b><br /><small>Sample creator</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="dots"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="news">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">FROM THE JOURNAL</span>
+            <h2>
+              Ideas from the <span class="gradient">connected world.</span>
+            </h2>
+            <p class="lead">
+              Explore trends, insights, and what's possible next.
+            </p>
+          </div>
+          <div class="grid g3">
+            <a class="card imgcard reveal tilt" href="article-5g.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80"
+                  alt="How 5G is changing digital experiences"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">NETWORKS • 5 MIN READ</span>
+                <h3>How 5G is changing digital experiences</h3>
+                <p>
+                  Explore the technologies behind responsive, always-on
+                  connections.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a class="card imgcard reveal tilt" href="article-resilient.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80"
+                  alt="Why resilient networks matter"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">BUSINESS • 4 MIN READ</span>
+                <h3>Why resilient networks matter</h3>
+                <p>
+                  Building a strong digital foundation for modern organizations.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            ><a
+              class="card imgcard reveal tilt"
+              href="article-smart-cities.html"
+              ><div class="ph">
+                <img
+                  loading="lazy"
+                  src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80"
+                  alt="The next era of smart cities"
+                />
+              </div>
+              <div class="content">
+                <span class="tag">INNOVATION • 6 MIN READ</span>
+                <h3>The next era of smart cities</h3>
+                <p>
+                  How connected infrastructure can enable more responsive
+                  cities.
+                </p>
+                <span class="tag">Learn more ↗</span>
+              </div></a
+            >
+          </div>
+          <div class="center" style="margin-top: 34px">
+            <a class="btn secondary" href="journal.html">All insights →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="help">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WE'RE HERE TO HELP</span>
+            <h2>Support that <span class="gradient">just works.</span></h2>
+            <p class="lead">Pick the fastest way to get help.</p>
+          </div>
+          <div class="grid g3">
+            <button class="card hub reveal tilt" data-assistant>
+              <div class="icon">✦</div>
+              <div>
+                <h3>Chat with Sadi</h3>
+                <p>Get instant answers from our AI assistant.</p>
+              </div></button
+            ><button
+              class="card hub reveal tilt"
+              data-assistant="My internet is slow"
+            >
+              <div class="icon">⚙</div>
+              <div>
+                <h3>Fix my internet</h3>
+                <p>Guided troubleshooting in under a minute.</p>
+              </div></button
+            ><button class="card hub reveal tilt" data-modal="track">
+              <div class="icon">⌕</div>
+              <div>
+                <h3>Track an order</h3>
+                <p>See where your installation stands.</p>
+              </div></button
+            ><button class="card hub reveal tilt" data-modal="callback">
+              <div class="icon">☎</div>
+              <div>
+                <h3>Request a callback</h3>
+                <p>Leave your number, we'll call you.</p>
+              </div></button
+            ><button class="card hub reveal tilt" data-modal="finder">
+              <div class="icon">◈</div>
+              <div>
+                <h3>Find my plan</h3>
+                <p>Three questions, one perfect match.</p>
+              </div></button
+            ><a class="card hub reveal tilt" href="support.html"
+              ><div class="icon">?</div>
+              <div>
+                <h3>Help center</h3>
+                <p>Guides and answers to common questions.</p>
+              </div></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section band" id="faq">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">NEED ANSWERS?</span>
+            <h2>Frequently asked <span class="gradient">questions.</span></h2>
+            <p>
+              Find quick answers about our demo services and how to get in
+              touch.
+            </p>
+            <a class="btn secondary" href="contact.html">Contact Support ↗</a>
+          </div>
+          <div class="reveal right">
+            <div class="faq open">
+              <button aria-expanded="true">
+                How can I check service availability? <span>+</span>
+              </button>
+              <p>
+                Use the coverage checker on this site. It queries the Sadam demo
+                API; replace the sample data with your real coverage database.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Are the plan prices final? <span>+</span>
+              </button>
+              <p>
+                No. Prices and package details are examples for this website
+                template and should be replaced with real offerings.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Do you offer business solutions? <span>+</span>
+              </button>
+              <p>
+                Yes — dedicated internet, SD-WAN, cloud connect, IoT and
+                security. See the Enterprise page or talk to our team.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                How do I contact your team? <span>+</span>
+              </button>
+              <p>
+                Use the contact form. Messages are sent to the backend and
+                stored so you can follow up.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section band" id="contact">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Ready for what's <span class="gradient">next?</span></h2>
+            <p>
+              Tell us what you're looking for. Whether it's home internet,
+              mobile connectivity, or business solutions, your next chapter
+              starts here.
+            </p>
+            <div class="card" style="margin-top: 30px">
+              <h3>Let's build your connection.</h3>
+              <p>
+                Email:
+                <a class="inl" href="mailto:sadaminfo@gmail.com"
+                  >sadaminfo@gmail.com</a
+                ><br />Phone:
+                <a class="inl" href="tel:0708405090">0708405090</a>
+              </p>
+              <p class="tag">● CONNECTIONS START HERE</p>
+            </div>
+          </div>
+          <div class="card reveal right">
+            <h3>Send us a message</h3>
+            <form class="form" data-endpoint="/api/contact">
+              <input
+                required
+                name="name"
+                placeholder="Your name"
+                aria-label="Your name"
+              />
+              <input
+                required
+                type="email"
+                name="email"
+                placeholder="Email address"
+                aria-label="Email address"
+              />
+              <select name="interest" aria-label="Service interest">
+                <option value="">I'm interested in...</option>
+                <option>5G Mobile</option>
+                <option>Fiber Internet</option>
+                <option>Business Solutions</option>
+                <option>Cloud Connectivity</option>
+                <option>Smart IoT</option>
+                <option>Other</option>
+              </select>
+              <textarea
+                required
+                name="message"
+                placeholder="Tell us about your needs..."
+                aria-label="Your message"
+              ></textarea>
+              <input
+                class="hp"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <button class="btn" type="submit">Send Message ↗</button>
+              <p class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section" style="padding-top: 0">
+        <div class="wrap newsletter reveal">
+          <div class="split" style="gap: 25px">
+            <div>
+              <span class="eyebrow">STAY IN THE LOOP</span>
+              <h2 style="font-size: 2.4rem">The future, delivered.</h2>
+              <p>Get occasional news about connectivity and innovation.</p>
+            </div>
+            <form data-endpoint="/api/newsletter">
+              <input
+                type="email"
+                name="email"
+                required
+                placeholder="Enter your email"
+                aria-label="Newsletter email"
+              /><input
+                class="hp"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+                style="position: absolute; left: -9999px"
+              /><button class="btn" type="submit">Subscribe ↗</button>
+            </form>
+          </div>
+          <p class="form-status" role="status" style="margin: 8px 0 0"></p>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>

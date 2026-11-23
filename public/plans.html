@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plans &amp; Pricing — SADAM</title>
+    <meta
+      name="description"
+      content="Compare Sadam fiber, 5G mobile and business plans."
+    />
+    <meta name="theme-color" content="#0c0815" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="pageLoader" role="status" aria-label="Loading">
+      <div class="ld-wrap">
+        <div class="ld-ring"></div>
+        <div class="ld-mark">⌁</div>
+      </div>
+      <div class="ld-name">SADAM<i>.</i></div>
+      <div class="ld-bar"><span></span></div>
+    </div>
+    <div id="site-header"></div>
+    <main>
+      <section
+        class="page-hero"
+        style="
+          --hero-img: url(&quot;https://images.unsplash.com/photo-1518770660439-4636190af475?w=1800&q=85&quot;);
+        "
+      >
+        <div class="wrap">
+          <div class="crumbs reveal"><a href="index.html">Home</a> / Plans</div>
+          <span class="eyebrow reveal">SIMPLE, FLEXIBLE PLANS</span>
+          <h1 class="reveal">
+            Your connection. <span class="gradient">Your choice.</span>
+          </h1>
+          <p class="lead reveal">
+            Compare fiber, mobile and business plans, then order online.
+            Illustrative pricing served by the Sadam API.
+          </p>
+          <div class="actions reveal"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="center" style="margin-bottom: 24px">
+            <button class="btn secondary" data-modal="finder">
+              ◈ Not sure? Find my perfect plan
+            </button>
+            <button
+              class="btn secondary"
+              data-assistant="Help me choose a plan"
+            >
+              ✦ Ask Sadi
+            </button>
+          </div>
+          <div class="tabs" id="planTabs">
+            <button data-cat="fiber" class="on">Fiber Home</button
+            ><button data-cat="mobile">5G Mobile</button
+            ><button data-cat="business">Business</button>
+          </div>
+          <div class="center">
+            <div class="switch" id="billing">
+              <span>Monthly</span
+              ><button aria-label="Toggle yearly billing"></button
+              ><span>Yearly <i class="save">2 months free</i></span>
+            </div>
+          </div>
+          <div class="grid g3" id="planGrid">
+            <p class="muted">Loading plans…</p>
+          </div>
+          <p class="muted center" style="font-size: 0.8rem; margin-top: 24px">
+            *All prices, benefits and statistics are placeholder demo content.
+          </p>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">SIDE BY SIDE</span>
+            <h2>Compare <span class="gradient">plans.</span></h2>
+          </div>
+          <div class="table-wrap reveal">
+            <table class="tbl">
+              <thead id="compareHead"></thead>
+              <tbody id="compareBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="section band" id="calc">
+        <div class="orb b"></div>
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">COST &amp; SPEED CALCULATOR</span>
+            <h2>
+              How much speed do you <span class="gradient">really need?</span>
+            </h2>
+            <p class="lead">
+              Move the sliders — we'll estimate your bandwidth and suggest a
+              plan.
+            </p>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal left">
+              <div class="range">
+                <label>People at home <b id="vPeople">4</b></label
+                ><input
+                  type="range"
+                  id="cPeople"
+                  min="1"
+                  max="10"
+                  value="4"
+                  aria-label="People at home"
+                />
+              </div>
+              <div class="range">
+                <label>Connected devices <b id="vDevices">12</b></label
+                ><input
+                  type="range"
+                  id="cDevices"
+                  min="1"
+                  max="40"
+                  value="12"
+                  aria-label="Devices"
+                />
+              </div>
+              <div class="range">
+                <label>Streaming per person / day <b id="vStream">3 h</b></label
+                ><input
+                  type="range"
+                  id="cStream"
+                  min="0"
+                  max="10"
+                  value="3"
+                  aria-label="Streaming hours"
+                />
+              </div>
+              <div class="toggle-row">
+                <button class="chip on" data-t="game">🎮 Online gaming</button
+                ><button class="chip on" data-t="wfh">💼 Work from home</button>
+              </div>
+              <button
+                class="btn secondary"
+                data-modal="finder"
+                style="margin-top: 12px"
+              >
+                ◈ Take the 3-question plan finder
+              </button>
+            </div>
+            <div class="card reveal right">
+              <span class="eyebrow">YOU NEED ABOUT</span>
+              <div class="bignum">
+                <span id="cMbps">0</span>
+                <small style="font-size: 1rem; color: var(--muted)">Mbps</small>
+              </div>
+              <div class="meter"><span id="cMeter"></span></div>
+              <p style="margin: 6px 0 0">
+                Recommended: <span id="cPlan"></span>
+              </p>
+              <div class="chartbox" style="height: 230px; margin-top: 10px">
+                <canvas id="cChart" aria-label="Estimated usage split"></canvas>
+              </div>
+              <div class="actions" style="margin-top: 14px">
+                <a id="cLink" class="btn" href="plans.html">Order this plan ↗</a
+                ><button
+                  id="cDetails"
+                  class="btn secondary"
+                  data-details="fiber-accelerate"
+                >
+                  Plan details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="order">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">ORDER ONLINE</span>
+            <h2>Ready to <span class="gradient">get connected?</span></h2>
+            <p>
+              Pick your plan, tell us where to connect and we'll confirm
+              shortly. This is a demo — no payment is taken, but your request is
+              saved by the backend with a reference number.
+            </p>
+            <ul class="features">
+              <li>No setup fees*</li>
+              <li>Change or cancel plans anytime*</li>
+              <li>Free self-install*</li>
+            </ul>
+          </div>
+          <div class="card reveal right">
+            <h3>Your order request</h3>
+            <form class="form" data-endpoint="/api/orders">
+              <select name="planId" id="orderPlan" aria-label="Plan"></select
+              ><input
+                type="hidden"
+                name="billing"
+                id="billingInput"
+                value="monthly"
+              />
+              <input
+                required
+                name="name"
+                placeholder="Full name"
+                aria-label="Full name"
+              /><input
+                required
+                type="email"
+                name="email"
+                placeholder="Email address"
+                aria-label="Email"
+              />
+              <input
+                name="phone"
+                placeholder="Phone (optional)"
+                aria-label="Phone"
+              /><input
+                required
+                name="address"
+                placeholder="Installation address / city"
+                aria-label="Address"
+              />
+              <input
+                class="hp"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              /><button class="btn" type="submit">
+                Submit order request ↗
+              </button>
+              <p class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="section band">
+        <div class="wrap split">
+          <div class="reveal left">
+            <span class="eyebrow">QUESTIONS</span>
+            <h2>Plan <span class="gradient">FAQ.</span></h2>
+          </div>
+          <div class="reveal right">
+            <div class="faq open">
+              <button aria-expanded="true">
+                Can I switch plans later? <span>+</span>
+              </button>
+              <p>
+                Yes. Upgrades and downgrades apply from the next billing cycle.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                Is there a contract? <span>+</span>
+              </button>
+              <p>
+                Plans are flexible with monthly or yearly billing in this demo.
+              </p>
+            </div>
+            <div class="faq">
+              <button aria-expanded="false">
+                What does 'unlimited' mean? <span>+</span>
+              </button>
+              <p>
+                Unlimited browsing is subject to fair-use. Replace with your
+                real policy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="center reveal">
+            <span class="eyebrow">WHAT CUSTOMERS PICK</span>
+            <h2>Plan popularity <span class="gradient">over time.</span></h2>
+          </div>
+          <div class="grid g2">
+            <div class="card reveal">
+              <h3>Plan mix of new orders</h3>
+              <p>Share by tier</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="plansmix"
+                  aria-label="Plan mix of new orders"
+                ></canvas>
+              </div>
+            </div>
+            <div class="card reveal">
+              <h3>Speed by connection type</h3>
+              <p>Typical peak Mbps</p>
+              <div class="chartbox">
+                <canvas
+                  data-stat="speed"
+                  aria-label="Speed by connection type"
+                ></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="data.js"></script>
+    <script src="assistant-engine.js"></script>
+    <script src="account-core.js"></script>
+    <script src="layout.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="app.js"></script>
+    <script src="features.js"></script>
+    <script src="assistant.js"></script>
+  </body>
+</html>
