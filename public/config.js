@@ -1,2 +1,1 @@
-// Paste the access key that web3forms.com emails to h.sadam2011@gmail.com
-window.WEB3FORMS_KEY = "PASTE_YOUR_ACCESS_KEY";
+window.WEB3FORMS_KEY = "7e9527b9-b081-4d77-8687-aed779b5aac2";
