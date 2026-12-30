@@ -1,0 +1,30 @@
+.lu{width:17px;height:17px;vertical-align:-3px;margin-right:5px;flex:none}
+.navlinks a:hover .lu,.iconbtn:hover .lu{animation:wig .5s ease}
+@keyframes wig{30%{transform:rotate(-14deg) scale(1.2)}65%{transform:rotate(10deg)}}
+.navlinks>a,.dd>a{position:relative}
+.navlinks>a:not(.btn)::after,.dd>a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--a);transform:scaleX(0);transition:transform .25s}
+.navlinks>a:hover::after,.dd>a:hover::after,.navlinks a.active::after{transform:scaleX(1)}
+@media(min-width:900px) and (max-width:1400px){.navlinks>a .lu,.dd>a .lu{display:none}}
+.tel{display:block;font-size:9px;letter-spacing:.3em;opacity:.7}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.act,.shot{font:inherit;color:inherit;text-align:left;cursor:pointer;border:1px solid rgb(var(--d-rgb)/.3);background:rgb(var(--d-rgb)/.08);border-radius:18px;padding:22px;display:grid;gap:8px;transition:transform .2s,border-color .2s}
+.act:hover,.shot:hover{transform:translateY(-4px);border-color:var(--a)}
+.act .lu{width:32px;height:32px;color:var(--a)}
+.act strong{color:var(--c);font-size:1.4rem}
+.shot{padding:8px 8px 14px}.shot img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.shot .lu{color:var(--a)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:inherit;color:inherit;background:none;border:1px solid rgb(var(--d-rgb)/.4);border-radius:30px;padding:8px 18px;cursor:pointer}
+.tabs button.on{background:var(--a);color:var(--on-a)}
+.ticker{overflow:hidden;padding:14px 0;background:linear-gradient(90deg,var(--a),var(--b));color:var(--on-a);font-weight:700}
+.ticker div{display:flex;gap:48px;width:max-content;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+dialog.pro{width:min(620px,92vw);border:1px solid rgb(var(--d-rgb)/.4);border-radius:20px;background:#1b112c;color:#fff;padding:26px}
+dialog.pro[open]{animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:scale(.92)}}
+dialog.pro::backdrop{background:#0009;backdrop-filter:blur(5px)}
+dialog.pro :is(video,img){width:100%;border-radius:12px}
+dialog.pro form{display:grid;gap:10px}
+dialog.pro :is(input,textarea){font:inherit;padding:12px;border-radius:10px;border:1px solid #fff3;background:#fff1;color:#fff}
+dialog.pro .x{float:right;background:none;border:0;color:inherit;font-size:20px;cursor:pointer}
+.auth.clean{display:flex;justify-content:center}.auth.clean .auth-panel{width:100%;max-width:520px}
+@media(prefers-reduced-motion:reduce){.ticker div,dialog.pro[open],.lu{animation:none!important}}

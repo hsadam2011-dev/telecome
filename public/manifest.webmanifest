@@ -1,7 +1,7 @@
 {
-  "name": "Sadam",
-  "short_name": "Sadam",
-  "description": "Sadam telecom \u2014 plans, usage, offers and support",
+  "name": "Hussain",
+  "short_name": "Hussain",
+  "description": "Hussain Telecom \u2014 plans, usage, offers and support",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",

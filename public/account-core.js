@@ -4,7 +4,7 @@
   const D =
     typeof module === "object" && module.exports
       ? require("./data.js")
-      : root.SADAM_DATA;
+      : root.HUSSAIN_DATA;
   const ALLP = Object.entries(D.PLANS).flatMap(([cat, ps]) =>
     ps.map((p) => ({ ...p, cat })),
   );
@@ -87,7 +87,7 @@
     },
     {
       id: "ad-security",
-      name: "Sadam Shield",
+      name: "Hussain Shield",
       price: 4,
       desc: "Secure DNS, malware blocking and parental controls.",
     },
@@ -125,7 +125,7 @@
       id: "of-mesh",
       tag: "HARDWARE",
       title: "Free Wi-Fi 6E mesh node",
-      desc: "Stay with Sadam for 12 months and we'll send a mesh node free.",
+      desc: "Stay with Hussain for 12 months and we'll send a mesh node free.",
       badge: "FREE GEAR",
       img: "desk",
       days: 34,
@@ -510,7 +510,7 @@
       affordable: points >= r.cost,
     }));
     const referral = {
-      code: "SADAM-" + (seed % 1e6).toString(36).toUpperCase().padStart(4, "0"),
+      code: "HUSSAIN-" + (seed % 1e6).toString(36).toUpperCase().padStart(4, "0"),
       invited: st.invited,
       earned: st.invited * 10,
     };
@@ -666,7 +666,7 @@
     };
     const wifiState = st.wifi || {
       ssid:
-        "Sadam-" + (seed % 10000).toString(16).toUpperCase().padStart(4, "0"),
+        "Hussain-" + (seed % 10000).toString(16).toUpperCase().padStart(4, "0"),
       guest: false,
     };
     const bestSpeed = Math.max(...speed.map((x) => x.down));
@@ -675,7 +675,7 @@
         id: "ac-welcome",
         icon: "👋",
         title: "Welcome aboard",
-        desc: "Create your Sadam account",
+        desc: "Create your Hussain account",
         unlocked: true,
       },
       {
@@ -703,7 +703,7 @@
         id: "ac-shield",
         icon: "🛡️",
         title: "Fortified",
-        desc: "Turn on Sadam Shield",
+        desc: "Turn on Hussain Shield",
         unlocked: !!st.addons["ad-security"],
       },
       {
@@ -730,10 +730,10 @@
     ];
     const secItems = [
       {
-        label: "Sadam Shield protection",
+        label: "Hussain Shield protection",
         pts: 30,
         done: !!st.addons["ad-security"],
-        hint: "Add Sadam Shield in Plan & add-ons",
+        hint: "Add Hussain Shield in Plan & add-ons",
       },
       {
         label: "5G backup connection",
@@ -827,7 +827,7 @@
     };
     const wifi = st.wifi || {
       ssid:
-        "Sadam-" + (seed % 10000).toString(16).toUpperCase().padStart(4, "0"),
+        "Hussain-" + (seed % 10000).toString(16).toUpperCase().padStart(4, "0"),
       guest: false,
     };
     return {

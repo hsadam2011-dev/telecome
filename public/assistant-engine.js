@@ -1,4 +1,4 @@
-/* Sadi — the Sadam customer assistant "brain".
+/* Hussain — the Hussain customer assistant "brain".
    Runs in the browser (works with NO server) and in Node (server.js uses the same file).
    It is a rule-based assistant with guided flows, tuned to the plans/coverage data in data.js.
    If ANTHROPIC_API_KEY is set, server.js can hand free-form questions to Claude instead (see README). */
@@ -6,7 +6,7 @@
   const D =
     typeof module === "object" && module.exports
       ? require("./data.js")
-      : root.SADAM_DATA;
+      : root.HUSSAIN_DATA;
   const C = D.CONTACT;
   const ALL = Object.entries(D.PLANS).flatMap(([cat, ps]) =>
     ps.map((p) => ({ ...p, cat })),
@@ -312,12 +312,12 @@
     ],
     [
       /\b(5g)\b.*\b(what|how|work|speed|better)\b|\bwhat is 5g\b/,
-      "**Sadam 5G** gives low latency (about 8–15 ms), fast speeds (typically 150–600 Mbps) and more capacity in busy places. It supports eSIM, Wi-Fi calling and roaming add-ons.",
+      "**Hussain 5G** gives low latency (about 8–15 ms), fast speeds (typically 150–600 Mbps) and more capacity in busy places. It supports eSIM, Wi-Fi calling and roaming add-ons.",
       link("5G details", "5g.html"),
     ],
     [
       /\b(fiber|fibre)\b.*\b(what|how|speed|install|work)\b|\bwhat is fiber\b/,
-      "**Sadam Fiber** delivers up to 1 Gbps with low jitter, a Wi-Fi 6 router and free self-install. It's great for streaming, gaming and working from home.",
+      "**Hussain Fiber** delivers up to 1 Gbps with low jitter, a Wi-Fi 6 router and free self-install. It's great for streaming, gaming and working from home.",
       link("Fiber details", "fiber.html"),
     ],
     [
@@ -372,7 +372,7 @@
     ],
     [
       /\b(pay|payment|bill|billing|invoice|card|charge)\b/,
-      "Billing is **monthly or yearly** (yearly includes two months free). Payment methods and invoices are managed in the Sadam app — this demo site doesn't take payments.",
+      "Billing is **monthly or yearly** (yearly includes two months free). Payment methods and invoices are managed in the Hussain app — this demo site doesn't take payments.",
       { label: "Billing FAQ", href: "support.html#faq" },
     ],
     [
@@ -392,7 +392,7 @@
     ],
     [
       /\b(app|application|download)\b/,
-      "The **Sadam app** lets you manage plans, check usage, run speed tests and control your Wi-Fi. See the app preview on the home page.",
+      "The **Hussain app** lets you manage plans, check usage, run speed tests and control your Wi-Fi. See the app preview on the home page.",
       link("App preview", "index.html#app"),
     ],
     [
@@ -455,7 +455,7 @@
       )
     )
       return out(
-        "Hi! 👋 I'm **Sadi**, Sadam's AI assistant. I can recommend a plan, check coverage, fix slow internet, track an order or connect you with a person. What would you like to do?",
+        "Hi! 👋 I'm **Hussain**, Hussain's AI assistant. I can recommend a plan, check coverage, fix slow internet, track an order or connect you with a person. What would you like to do?",
         { chips: MAIN_CHIPS },
       );
     if (has(t, /\b(thanks|thank you|thx|cheers|appreciate)\b/))
@@ -481,7 +481,7 @@
       )
     )
       return out(
-        "I'm **Sadi**, Sadam's virtual assistant. I'm an AI, so I can make mistakes — for anything important I can connect you with the team.",
+        "I'm **Hussain**, Hussain's virtual assistant. I'm an AI, so I can make mistakes — for anything important I can connect you with the team.",
         { chips: ["What can you do?", "Talk to a human"] },
       );
     if (
@@ -516,7 +516,7 @@
       )
     )
       return out(
-        `Of course — you can reach the Sadam team directly, or I can arrange a callback.`,
+        `Of course — you can reach the Hussain team directly, or I can arrange a callback.`,
         {
           cards: [{ type: "contact" }],
           chips: [
@@ -731,7 +731,7 @@
     }
     if (has(t, /\b(business|enterprise|office|sla|sd-wan|company)\b/))
       return out(
-        "**Sadam Business** offers dedicated fiber from 500 Mbps to 10 Gbps+, SD-WAN, managed Wi-Fi, cloud connect and 24/7 priority support with SLA targets.",
+        "**Hussain Business** offers dedicated fiber from 500 Mbps to 10 Gbps+, SD-WAN, managed Wi-Fi, cloud connect and 24/7 priority support with SLA targets.",
         {
           cards: D.PLANS.business.map((p) =>
             planCard({ ...p, cat: "business" }),
@@ -781,7 +781,7 @@
     MAIN_CHIPS,
     greeting: () =>
       out(
-        "Hi! 👋 I'm **Sadi**, Sadam's AI assistant. Ask me anything, or pick a quick option below.",
+        "Hi! 👋 I'm **Hussain**, Hussain's AI assistant. Ask me anything, or pick a quick option below.",
         { chips: MAIN_CHIPS },
       ),
   };

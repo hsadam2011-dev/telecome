@@ -1,4 +1,4 @@
-/* Sadam Auth (browser).
+/* Hussain Auth (browser).
    - If the Node server is running, accounts live on the server (scrypt-hashed passwords, HttpOnly signed cookie).
    - If not, everything runs in "demo mode" inside this browser (localStorage) so the whole site still works.
      Demo mode is NOT secure storage — it exists so you can try the product without a backend. */

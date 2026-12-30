@@ -190,7 +190,7 @@
   /* ---------- command palette (Ctrl/⌘+K or "/") ---------- */
   const ITEMS = [
     ["Home", "index.html", "⌂", "home start"],
-    ["About Sadam", "about.html", "ⓘ", "about company mission vision team"],
+    ["About Hussain", "about.html", "ⓘ", "about company mission vision team"],
     ["Services", "services.html", "▦", "services all"],
     ["5G Mobile Network", "5g.html", "⌁", "5g mobile wireless phone"],
     [
@@ -219,7 +219,7 @@
     ["Enterprise / Sales", "enterprise.html", "▤", "enterprise sales quote"],
     ["Support center", "support.html", "?", "support help faq troubleshoot"],
     [
-      "AI Assistant — Sadi",
+      "AI Assistant — Hussain",
       "assistant.html",
       "✦",
       "ai assistant chat bot sadi",
@@ -247,7 +247,7 @@
     ],
   ];
   const ACTS = [
-    ["Chat with Sadi (AI)", "assistant", "✦", "ask ai chat help"],
+    ["Chat with Hussain (AI)", "assistant", "✦", "ask ai chat help"],
     ["Find my perfect plan", "finder", "◈", "plan finder quiz recommend"],
     ["Track an order", "track", "⌕", "track order status reference"],
     ["Request a callback", "callback", "☎", "callback call me"],
@@ -317,7 +317,7 @@
               `<li data-i="${i}"><i>${x.a[2]}</i>${esc(x.a[0])}<small>${x.act ? "action" : x.a[1].replace(".html", "")}</small></li>`,
           )
           .join("")
-      : '<div class="empty">No results — try asking Sadi instead.</div>';
+      : '<div class="empty">No results — try asking Hussain instead.</div>';
     $$("li", ul).forEach(
       (li) => (li.onclick = () => runPal(palList[+li.dataset.i])),
     );

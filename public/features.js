@@ -2,7 +2,7 @@
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const D = window.SADAM_DATA,
+  const D = window.HUSSAIN_DATA,
     E = window.SadamEngine,
     UI = window.SadamUI;
   const esc = UI.esc;
@@ -203,7 +203,7 @@
           href: "plans.html?plan=" + p.id + "#order",
         },
         {
-          label: "Ask Sadi",
+          label: "Ask Hussain",
           kind: "secondary",
           onClick: () =>
             window.SadamAssistant &&
@@ -412,7 +412,7 @@
             close: false,
           },
           {
-            label: "Ask Sadi",
+            label: "Ask Hussain",
             kind: "secondary",
             onClick: () =>
               window.SadamAssistant &&
@@ -484,7 +484,7 @@
                 `<div class="faq"><button aria-expanded="false"><span style="color:#fff;transform:none"><span class="pill cat">${f[0]}</span>${esc(f[1])}</span><span>+</span></button><p>${esc(f[2])}</p></div>`,
             )
             .join("")
-        : `<p class="muted center">No answers match — <a class="tag" href="#" data-assistant="${esc(q)}">ask Sadi instead ↗</a></p>`;
+        : `<p class="muted center">No answers match — <a class="tag" href="#" data-assistant="${esc(q)}">ask Hussain instead ↗</a></p>`;
     };
     $("#faqChips").addEventListener("click", (e) => {
       const b = e.target.closest("[data-c]");

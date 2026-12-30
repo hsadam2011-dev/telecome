@@ -1,12 +1,12 @@
 /* Shared header + footer. Edit links here once and every page updates. */
 (function () {
   const SERVICES = [
-    ["5g.html", "⌁", "5G Mobile Network"],
-    ["fiber.html", "◉", "Fiber Internet"],
-    ["business.html", "▣", "Business Solutions"],
-    ["cloud.html", "☁", "Cloud Connectivity"],
-    ["iot.html", "◎", "Smart IoT"],
-    ["security.html", "◇", "Network Security"],
+    ["5g.html", '', "5G Mobile Network"],
+    ["fiber.html", '', "Fiber Internet"],
+    ["business.html", '', "Business Solutions"],
+    ["cloud.html", '', "Cloud Connectivity"],
+    ["iot.html", '', "Smart IoT"],
+    ["security.html", '', "Network Security"],
   ];
   const page = location.pathname.split("/").pop() || "index.html";
   const on = (...names) => (names.includes(page) ? " active" : "");
@@ -15,27 +15,27 @@
   <div id="scrollbar"></div>
   <header class="nav-shell" id="navShell">
     <nav class="topbar wrap">
-      <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>SADAM<span style="color:var(--a)">.</span></span></a>
+      <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>HUSSAIN<small class="tel">TELECOM</small></span></a>
       <div class="navlinks" id="navlinks">
         <a href="about.html" class="${on("about.html").trim()}">About</a>
         <div class="dd">
           <a href="services.html" class="${on("services.html", ...SERVICES.map((s) => s[0])).trim()}">Services ▾</a>
           <div class="dd-menu">
-            ${SERVICES.map((s) => `<a href="${s[0]}"><i>${s[1]}</i>${s[2]}</a>`).join("")}
+            ${SERVICES.map((s) => `<a href="${s[0]}">${s[2]}</a>`).join("")}
           </div>
         </div>
         <a href="plans.html" class="${on("plans.html").trim()}">Plans</a>
         <a href="coverage.html" class="${on("coverage.html").trim()}">Coverage</a>
         <a href="support.html" class="${on("support.html").trim()}">Support</a>
-        <a href="assistant.html" class="${on("assistant.html").trim()}">Sadi AI<span class="newtag">NEW</span></a>
+        <a href="assistant.html" class="${on("assistant.html").trim()}">Hussain AI<span class="newtag">NEW</span></a>
         <div class="dd">
           <a href="network.html" class="${on("network.html", "enterprise.html", "journal.html", "contact.html").trim()}">More ▾</a>
           <div class="dd-menu">
-            <a href="network.html"><i>∿</i>Network status</a><a href="enterprise.html"><i>▤</i>Enterprise</a><a href="journal.html"><i>✎</i>Insights</a><a href="contact.html"><i>✉</i>Contact</a>
+            <a href="network.html">Network status</a><a href="enterprise.html">Enterprise</a><a href="journal.html">Insights</a><a href="contact.html">Contact</a>
           </div>
         </div>
         <div class="navtools">
-          <div class="themewrap"><button class="iconbtn" aria-label="Change colour theme" aria-haspopup="true">🎨</button>
+          <div class="themewrap"><button class="iconbtn" aria-label="Change colour theme" aria-haspopup="true">Theme</button>
             <div class="thememenu"><b>Colour theme</b>${Object.entries(
               window.SadamTheme.themes,
             )
@@ -44,7 +44,7 @@
                   `<button data-theme="${k}" class="${k === window.SadamTheme.current() ? "on" : ""}"><i class="sw2" style="background:linear-gradient(135deg,${v.sw[0]},${v.sw[1]})"></i>${v.label}</button>`,
               )
               .join("")}</div></div>
-          <button class="iconbtn" data-search aria-label="Search the site">🔍 <kbd>Ctrl K</kbd></button>
+          <button class="iconbtn" data-search aria-label="Search the site">Search <kbd>Ctrl K</kbd></button>
           <span id="navAuth"><a class="btn sm secondary" href="signin.html">Sign in</a></span>
           <a class="btn sm" href="plans.html">Get Connected ↗</a>
         </div>
@@ -58,17 +58,17 @@
     <div class="wrap">
       <div class="footer-links">
         <div>
-          <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>SADAM.</span></a>
+          <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>HUSSAIN.</span></a>
           <p>Connecting people. Empowering possibilities. Building tomorrow.</p>
           <div class="foot-contact"><a href="mailto:sadaminfo@gmail.com">✉ sadaminfo@gmail.com</a><a href="tel:0708405090">☎ 0708405090</a></div>
         </div>
         <div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#vision">Our Mission</a><a href="journal.html">Insights</a><a href="contact.html">Contact</a></div>
         <div><h4>Solutions</h4><a href="5g.html">5G Mobile</a><a href="fiber.html">Fiber Internet</a><a href="business.html">Business</a><a href="cloud.html">Cloud</a></div>
-        <div><h4>Explore</h4><a href="plans.html">Plans</a><a href="coverage.html">Coverage</a><a href="network.html">Network Status</a><a href="enterprise.html">Enterprise</a><a href="support.html">Support</a><a href="assistant.html">Sadi AI</a><a href="signin.html">Sign in</a></div>
+        <div><h4>Explore</h4><a href="plans.html">Plans</a><a href="coverage.html">Coverage</a><a href="network.html">Network Status</a><a href="enterprise.html">Enterprise</a><a href="support.html">Support</a><a href="assistant.html">Hussain AI</a><a href="signin.html">Sign in</a></div>
         <div><h4>Innovation</h4><a href="innovation-iot.html">Intelligent IoT</a><a href="innovation-immersive.html">Immersive</a><a href="innovation-edge.html">Edge Computing</a><a href="security.html">Security</a></div>
       </div>
       <div class="footer-bottom">
-        © <span id="year"></span> Sadam. Concept website / demo brand. All figures, plans, testimonials and coverage visuals are illustrative.
+        © <span id="year"></span> Hussain Telecom. Concept website / demo brand. All figures, plans, testimonials and coverage visuals are illustrative.
         &nbsp;·&nbsp;<a href="privacy.html" style="display:inline">Privacy</a>&nbsp;·&nbsp;<a href="terms.html" style="display:inline">Terms</a>
       </div>
     </div>
@@ -183,3 +183,6 @@
       navigator.serviceWorker.register("sw.js").catch(() => {}),
     );
 })();
+
+/* load extras on every page */
+document.head.insertAdjacentHTML("beforeend",'<link rel="stylesheet" href="pro.css">');

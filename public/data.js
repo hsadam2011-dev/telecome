@@ -1,5 +1,5 @@
 /* Single source of demo data.
-   - In the browser it becomes window.SADAM_DATA, so plans / coverage / charts work
+   - In the browser it becomes window.HUSSAIN_DATA, so plans / coverage / charts work
      even when the Node server is NOT running (just open index.html).
    - server.js require()s this same file, so the API returns identical data. */
 (function (root) {
@@ -198,11 +198,11 @@
       values: [38, 32, 22, 8],
     },
     latency: {
-      labels: ["4G", "Cable", "Sadam Fiber", "Sadam 5G", "Edge"],
+      labels: ["4G", "Cable", "Hussain Fiber", "Hussain 5G", "Edge"],
       values: [48, 22, 6, 9, 3],
     },
     speed: {
-      labels: ["Basic DSL", "Cable", "4G LTE", "Sadam 5G", "Sadam Fiber"],
+      labels: ["Basic DSL", "Cable", "4G LTE", "Hussain 5G", "Hussain Fiber"],
       values: [25, 200, 90, 600, 1000],
     },
     uptime: {
@@ -290,7 +290,7 @@
   const DEVICES = [
     {
       id: "dev-router",
-      name: "Sadam Wi-Fi 6E Router",
+      name: "Hussain Wi-Fi 6E Router",
       price: 79,
       img: "hw",
       tag: "ROUTER",
@@ -304,7 +304,7 @@
     },
     {
       id: "dev-mesh",
-      name: "Sadam Mesh Node (2-pack)",
+      name: "Hussain Mesh Node (2-pack)",
       price: 129,
       img: "desk",
       tag: "MESH",
@@ -318,7 +318,7 @@
     },
     {
       id: "dev-hotspot",
-      name: "Sadam 5G Pocket Hotspot",
+      name: "Hussain 5G Pocket Hotspot",
       price: 99,
       img: "phone",
       tag: "HOTSPOT",
@@ -336,7 +336,7 @@
       price: 5,
       img: "tech",
       tag: "eSIM",
-      blurb: "Switch to Sadam in minutes — no plastic SIM needed.",
+      blurb: "Switch to Hussain in minutes — no plastic SIM needed.",
       specs: [
         "Instant activation by QR code",
         "Keep your current number",
@@ -350,17 +350,17 @@
     [
       "Internet",
       "My internet is slow — what should I do?",
-      "Restart your router (unplug 30 seconds), test over a cable, move closer to the router and run the speed test on our home page. If it's still slow, ask Sadi or request a callback.",
+      "Restart your router (unplug 30 seconds), test over a cable, move closer to the router and run the speed test on our home page. If it's still slow, ask Hussain or request a callback.",
     ],
     [
       "Internet",
       "How do I set up my router?",
-      "Plug in power and the fiber cable, wait for the light to turn solid green, then follow the setup steps in the Sadam app or on the sticker under the router.",
+      "Plug in power and the fiber cable, wait for the light to turn solid green, then follow the setup steps in the Hussain app or on the sticker under the router.",
     ],
     [
       "Internet",
       "How do I change my Wi-Fi name and password?",
-      "Open the Sadam app → Wi-Fi → Edit network. Choose a name and a strong password of 12+ characters, then save.",
+      "Open the Hussain app → Wi-Fi → Edit network. Choose a name and a strong password of 12+ characters, then save.",
     ],
     [
       "Mobile",
@@ -428,5 +428,5 @@
     CONTACT: { email: "sadaminfo@gmail.com", phone: "0708405090" },
   };
   if (typeof module === "object" && module.exports) module.exports = D;
-  else root.SADAM_DATA = D;
+  else root.HUSSAIN_DATA = D;
 })(typeof window !== "undefined" ? window : globalThis);

@@ -1,4 +1,4 @@
-# SADAM — telecom website
+# HUSSAIN — telecom website
 
 Works two ways:
 
@@ -20,7 +20,7 @@ connection to the server.
 - **No more curtain:** page changes show a small animated loading icon instead.
 - **Dashboard v2:** animated aurora background, level ring and sliding menu, orbit banner with live speed, count-up numbers, live bandwidth monitor,
   "coming up" calendar, daily lucky wheel, daily check-in streak, achievements, data goal ring, security score, control center (boost mode, restart router, bedtime mode),
-  guided tour, appearance settings (themes, calm mode) and "Install the Sadam app" (PWA: `manifest.webmanifest`, `sw.js`, works offline once visited over http/https).
+  guided tour, appearance settings (themes, calm mode) and "Install the Hussain app" (PWA: `manifest.webmanifest`, `sw.js`, works offline once visited over http/https).
 
 ## Accounts & customer dashboard
 - **`signin.html`** — sign in / create account (password strength meter, show/hide, remember me, forgot-password dialog, demo account button).
@@ -36,12 +36,12 @@ connection to the server.
 - All dashboard numbers (usage, bills, devices, offers) are generated demo data, deterministic per account (`public/account-core.js`).
 
 ## New in the previous version
-- **Sadi, the AI assistant** — floating chat on every page + full page `assistant.html`.
+- **Hussain, the AI assistant** — floating chat on every page + full page `assistant.html`.
   Plans & budget recommendations, plan-finder flow, coverage by city, troubleshooting flow,
   order tracking, eSIM/roaming/devices answers, voice input, read-aloud, human hand-off.
   Works with NO server (rule-based engine in `public/assistant-engine.js`).
   Optional: set `ANTHROPIC_API_KEY` (and optionally `ANTHROPIC_MODEL`) before `node server.js`
-  and free-form questions Sadi can't answer locally are sent to Claude from the server.
+  and free-form questions Hussain can't answer locally are sent to Claude from the server.
 - Dialogs: plan details, plan finder quiz, order tracker, callback request, device specs, success dialog with confetti, cookie notice.
 - Command palette: press **Ctrl/⌘ + K** (or `/`) to search pages and actions.
 - Sections: AI assistant, cost & speed calculator, devices, app preview, comparison table, sustainability rings, support hub, gallery.

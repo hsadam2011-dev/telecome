@@ -2,7 +2,7 @@
 (function () {
   const Auth = window.SadamAuth,
     UI = window.SadamUI,
-    D = window.SADAM_DATA;
+    D = window.HUSSAIN_DATA;
   const $ = (s, r = document) => r.querySelector(s),
     $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = UI.esc,
@@ -45,9 +45,9 @@
   const VIDEOS = [
     {
       id: "welcome",
-      title: "Welcome to Sadam",
+      title: "Welcome to Hussain",
       len: "0:12",
-      desc: "A quick tour of what your Sadam network can do for you.",
+      desc: "A quick tour of what your Hussain network can do for you.",
       cat: "Getting started",
     },
     {
@@ -85,7 +85,7 @@
     ],
     [
       "sec",
-      "Turn on Sadam Shield",
+      "Turn on Hussain Shield",
       "Block malware and phishing sites for every device on your network.",
     ],
     [
@@ -244,7 +244,7 @@
     <div class="dash-grid">
       <aside class="dside"><div class="card dprof"><div class="lvwrap"><svg viewBox="0 0 56 56"><circle class="bg" cx="28" cy="28" r="25"/><circle class="fg" id="lvFg" cx="28" cy="28" r="25"/></svg><div class="avatar big" id="sAv"></div><em class="lvtag" id="sLv"></em></div><div><b id="sName"></b><small id="sPlan" class="muted"></small></div></div>
         <nav class="dnav card" aria-label="Dashboard"><span class="navpill"></span>${TABS.map((t) => `<button data-tab="${t[0]}"><i>${t[1]}</i><span>${t[2]}</span><em class="dot" id="nd-${t[0]}" hidden></em></button>`).join("")}</nav>
-        <div class="card dhelp"><b>Need a hand?</b><p>Sadi, our AI assistant, can answer most questions instantly.</p><div class="actions" style="margin:0"><button class="btn sm" data-assistant>Ask Sadi ✦</button><button class="btn sm secondary" data-act="tour">Take a tour</button></div></div>
+        <div class="card dhelp"><b>Need a hand?</b><p>Hussain, our AI assistant, can answer most questions instantly.</p><div class="actions" style="margin:0"><button class="btn sm" data-assistant>Ask Hussain ✦</button><button class="btn sm secondary" data-act="tour">Take a tour</button></div></div>
         <button class="btn secondary sm" data-act="signout" style="width:100%;justify-content:center">⎋ Sign out</button></aside>
       <div class="dmain"><header class="dtop"><div><span class="eyebrow" id="tEye">DASHBOARD</span><h1 id="tTitle"></h1></div>
         <div class="dtools"><button class="btn sm secondary" data-act="speed">⚡ Speed test</button><div class="bellwrap"><button class="iconbtn bell" data-act="bell" aria-label="Notifications">🔔<b id="bellN" hidden></b></button><div class="bellpanel" id="bellP"></div></div></div></header>
@@ -348,7 +348,7 @@
     return `
     <div class="dbanner aurora reveal-in"><div class="bn-text"><span class="pill">${esc(p.name)} · ${p.status}</span><h2><span id="typed" data-text="${greetWord()}, ${first}">${greetWord()}, ${first}</span><span class="caret">|</span> <span class="wavehand">👋</span></h2>
       <p>${b.balance > 0 ? `You have <b style="color:var(--c)">${money(b.balance)}</b> due on ${dfmt(b.dueDate)}.` : "You're all paid up and your network is healthy."} ${data.summary.devicesOnline} of ${data.summary.devicesTotal} devices are online.</p>
-      <div class="actions" style="margin-top:14px">${b.balance > 0 ? `<button class="btn" data-act="pay">Pay ${money(b.balance)}</button>` : `<button class="btn" data-tab-go="offers">See your offers ★</button>`}<button class="btn secondary" data-act="speed">⚡ Run speed test</button><button class="btn secondary" data-assistant>✦ Ask Sadi</button></div></div>
+      <div class="actions" style="margin-top:14px">${b.balance > 0 ? `<button class="btn" data-act="pay">Pay ${money(b.balance)}</button>` : `<button class="btn" data-tab-go="offers">See your offers ★</button>`}<button class="btn secondary" data-act="speed">⚡ Run speed test</button><button class="btn secondary" data-assistant>✦ Ask Hussain</button></div></div>
       <div class="orbit" aria-hidden="true"><div class="core"><b>⌁</b><small id="orbSpeed">${last.down}</small><em>Mbps</em></div>
         <div class="orb-ring r1">${icons
           .slice(0, 2)
@@ -384,7 +384,7 @@
         .join("")}</div></div></div>
     <div class="ph" style="margin:34px 0 14px"><h3>Offers picked for you</h3><button class="tag" data-tab-go="offers" style="background:none;border:0">See all ↗</button></div>
     <div class="grid g3">${top.map(offerCard).join("") || '<p class="muted">You\'ve redeemed every available offer — new ones are coming soon!</p>'}</div>
-    <div class="grid g2" style="margin-top:34px"><div class="card vspot" data-act="play" data-i="0"><div class="vposter"><img src="video/welcome.jpg" alt="" /><b>▶</b></div><div class="vcap"><span class="tag">VIDEO · 0:12</span><h3>Welcome to Sadam</h3><p>Watch a quick tour of your network.</p></div></div>
+    <div class="grid g2" style="margin-top:34px"><div class="card vspot" data-act="play" data-i="0"><div class="vposter"><img src="video/welcome.jpg" alt="" /><b>▶</b></div><div class="vcap"><span class="tag">VIDEO · 0:12</span><h3>Welcome to Hussain</h3><p>Watch a quick tour of your network.</p></div></div>
       <div class="card vspot" data-act="play" data-i="1"><div class="vposter"><img src="video/router-setup.jpg" alt="" /><b>▶</b></div><div class="vcap"><span class="tag">HOW-TO · 0:16</span><h3>Set up your router in 4 steps</h3><p>Get online in minutes.</p></div></div></div>`;
   };
   R.overview.after = () => {
@@ -618,7 +618,7 @@
       <div class="rowsw"><div><b>Autopay</b><small class="muted">Pay automatically on the due date</small></div><button class="sw ${b.autopay ? "on" : ""}" data-act="autopay" role="switch" aria-checked="${b.autopay}" aria-label="Autopay"></button></div></div>
       <div class="card panel"><div class="ph"><h3>Billing history</h3><small>Last 6 months</small></div><div class="chartbox"><canvas id="blHist"></canvas></div></div></div>
     <div class="grid g2" style="margin-top:20px"><div class="card panel"><div class="ph"><h3>Payment method</h3></div><div class="paycard"><span>VISA</span><b>•••• •••• •••• ${b.card.last4}</b><small>Expires 09/29 · ${esc(data.profile.name)}</small></div><p class="muted" style="font-size:.8rem;margin:10px 0 0">Demo card — no real payment data is stored.</p></div>
-      <div class="card panel"><div class="ph"><h3>Need help with a bill?</h3></div><p>Questions about a charge? Sadi can explain it, or you can open a billing ticket.</p><div class="actions"><button class="btn secondary" data-assistant="Billing question">Ask Sadi ✦</button><button class="btn secondary" data-act="newticket" data-cat="Billing">Open ticket</button></div></div></div>
+      <div class="card panel"><div class="ph"><h3>Need help with a bill?</h3></div><p>Questions about a charge? Hussain can explain it, or you can open a billing ticket.</p><div class="actions"><button class="btn secondary" data-assistant="Billing question">Ask Hussain ✦</button><button class="btn secondary" data-act="newticket" data-cat="Billing">Open ticket</button></div></div></div>
     <div class="card panel" style="margin-top:20px"><div class="ph"><h3>Invoices</h3></div><div class="table-wrap"><table class="tbl"><thead><tr><th>Invoice</th><th>Date</th><th>Plan</th><th>Amount</th><th>Status</th><th></th></tr></thead><tbody>${b.invoices.map((i) => `<tr><td>${i.id}</td><td>${dfmt(i.date)}</td><td>${esc(i.plan)}</td><td>${money(i.amount)}</td><td><span class="st ${i.status === "Paid" ? "ok" : "warn"}">${i.status}</span></td><td><button class="btn sm secondary" data-act="invoice" data-id="${i.id}">⬇ Download</button></td></tr>`).join("")}</tbody></table></div></div>`;
   };
   R.billing.after = () => {
@@ -654,7 +654,7 @@
     return `
     <div class="dbanner"><div><span class="pill">★ MADE FOR YOU</span><h2>${data.offers.filter((o) => !o.redeemed).length} offers waiting</h2><p>${near ? `Hurry — “${esc(near.title)}” ends in <b style="color:var(--c)">${daysLeft(near.expires)} days</b>.` : "You've redeemed everything — check back soon!"}</p></div><div class="banner-art" aria-hidden="true"><i></i><i></i><i></i><b>★</b></div></div>
     <div class="grid g3" style="margin-top:20px">${data.offers.map(offerCard).join("")}</div>
-    <div class="grid g2" style="margin-top:30px"><div class="card panel glowborder"><div class="ph"><h3>Sadam Rewards</h3><span class="st ok">${p.tier}</span></div><div class="bignum">${p.points.toLocaleString()} <small style="font-size:1rem;color:var(--muted)">points</small></div>
+    <div class="grid g2" style="margin-top:30px"><div class="card panel glowborder"><div class="ph"><h3>Hussain Rewards</h3><span class="st ok">${p.tier}</span></div><div class="bignum">${p.points.toLocaleString()} <small style="font-size:1rem;color:var(--muted)">points</small></div>
       <div class="meter big"><span style="width:${nxt ? Math.min(100, (p.points / nxt) * 100) : 100}%"></span></div><p class="muted">${nxt ? nxt - p.points + " points to " + (p.tier === "Silver" ? "Gold" : "Platinum") : "You're at the top tier — thank you! 🎉"}</p>
       <div class="rewards">${data.rewards.map((w) => `<div class="rw"><i>${w.icon}</i><span><b>${esc(w.title)}</b><small>${w.cost} pts</small></span><button class="btn sm ${w.affordable ? "" : "secondary"}" data-act="reward" data-id="${w.id}" ${w.affordable ? "" : "disabled"}>Claim</button></div>`).join("")}</div></div>
       <div class="card panel"><div class="ph"><h3>Refer a friend</h3><small>You both get $10</small></div><div class="refbox"><span>${r.code}</span><button type="button" data-act="copy" data-v="${r.code}">Copy</button></div>
@@ -692,7 +692,7 @@
       <div class="card panel plist" style="padding:14px"><div class="ph" style="padding:4px 6px"><h3>Playlist</h3><small>${VIDEOS.length} videos</small></div>${VIDEOS.map((x, i) => `<button class="pli ${i === vid ? "on" : ""}" data-act="vid" data-i="${i}"><span class="th"><img src="video/${x.id}.jpg" alt="" /><b>▶</b></span><span><b>${esc(x.title)}</b><small>${x.cat} · ${x.len}</small></span></button>`).join("")}</div></div>
     <div class="ph" style="margin:34px 0 14px"><h3>Tips & guides</h3><small>Click an image to enlarge</small></div>
     <div class="grid g3">${TIPS.map((t, i) => `<article class="card imgcard tipcard" data-act="tip" data-i="${i}" tabindex="0"><div class="ph">${img(t[0], i)}</div><div class="content"><span class="tag">TIP ${i + 1}</span><h3>${esc(t[1])}</h3><p>${esc(t[2])}</p></div></article>`).join("")}</div>
-    <div class="ph" style="margin:34px 0 14px"><h3>From the Sadam journal</h3><a class="tag" href="journal.html">All articles ↗</a></div>
+    <div class="ph" style="margin:34px 0 14px"><h3>From the Hussain journal</h3><a class="tag" href="journal.html">All articles ↗</a></div>
     <div class="grid g3">${[
       [
         "article-5g",
@@ -785,7 +785,7 @@
   };
 
   R.support = () => `
-    <div class="grid g4"><button class="card hub" data-assistant><div class="icon">✦</div><div><h3>Chat with Sadi</h3><p>Instant AI answers</p></div></button><button class="card hub" data-modal="callback"><div class="icon">☎</div><div><h3>Callback</h3><p>We'll call you</p></div></button><button class="card hub" data-modal="track"><div class="icon">⌕</div><div><h3>Track order</h3><p>Check status</p></div></button><a class="card hub" href="network.html"><div class="icon">∿</div><div><h3>Network status</h3><p>Live health</p></div></a></div>
+    <div class="grid g4"><button class="card hub" data-assistant><div class="icon">✦</div><div><h3>Chat with Hussain</h3><p>Instant AI answers</p></div></button><button class="card hub" data-modal="callback"><div class="icon">☎</div><div><h3>Callback</h3><p>We'll call you</p></div></button><button class="card hub" data-modal="track"><div class="icon">⌕</div><div><h3>Track order</h3><p>Check status</p></div></button><a class="card hub" href="network.html"><div class="icon">∿</div><div><h3>Network status</h3><p>Live health</p></div></a></div>
     <div class="ph" style="margin:30px 0 12px"><h3>Your tickets</h3><button class="btn sm" data-act="newticket">＋ New ticket</button></div>
     <div class="card panel" style="padding:8px">${data.tickets.map((t) => `<button class="tkrow" data-act="ticket" data-id="${t.id}"><span><b>${esc(t.subject)}</b><small class="muted">${t.id} · ${t.cat} · updated ${ago(t.updated)}</small></span><span class="st ${t.status === "Open" ? "warn" : "ok"}">${t.status}</span></button>`).join("")}</div>
     <div class="ph" style="margin:30px 0 12px"><h3>Quick answers</h3><a class="tag" href="support.html#faq">Help center ↗</a></div>
@@ -823,7 +823,7 @@
       )
       .join("")}</div>
       <div class="rowsw"><div><b>Calm mode</b><small class="muted">Turn off background animation</small></div><button class="sw ${calm ? "on" : ""}" data-act="calm" role="switch" aria-checked="${calm}" aria-label="Calm mode"></button></div>
-      <div class="rowsw"><div><b>Install the Sadam app</b><small class="muted">Add it to your home screen or desktop</small></div><button class="btn sm secondary" data-act="install">Install</button></div></div>
+      <div class="rowsw"><div><b>Install the Hussain app</b><small class="muted">Add it to your home screen or desktop</small></div><button class="btn sm secondary" data-act="install">Install</button></div></div>
       <div class="card panel"><div class="ph"><h3>Security</h3></div><form data-form="password"><div class="field">Current password<input type="password" name="current" required autocomplete="current-password" /></div><div class="field">New password<input type="password" name="next" required minlength="8" autocomplete="new-password" /></div><button class="btn" type="submit">Change password</button></form>
       <div class="rowsw"><div><b>Sign out everywhere</b><small class="muted">End all active sessions</small></div><button class="btn sm secondary" data-act="signoutall">Sign out all</button></div></div></div>
     <div class="card panel danger" style="margin-top:20px"><div class="ph"><h3>Your data</h3></div><p>Download everything we hold about your account, or delete your account permanently.</p><div class="actions"><button class="btn secondary" data-act="export">⬇ Download my data</button><button class="btn secondary" data-act="delete" style="border-color:#ff5d73;color:#ff8a8a">Delete account</button></div></div>`;
@@ -1381,7 +1381,7 @@
       title: esc(t.subject),
       sub: t.id,
       wide: true,
-      html: `<div class="convo">${t.messages.map((x) => `<div class="cm ${x.from}"><small>${x.from === "you" ? "You" : "Sadam support"} · ${ago(x.at)}</small>${esc(x.text)}</div>`).join("")}</div>${t.status !== "Resolved" || true ? `<form id="rpl" class="checker" style="margin-top:14px"><input name="text" placeholder="Write a reply…" required aria-label="Reply" /><button class="btn" type="submit">Send</button></form>` : ""}`,
+      html: `<div class="convo">${t.messages.map((x) => `<div class="cm ${x.from}"><small>${x.from === "you" ? "You" : "Hussain support"} · ${ago(x.at)}</small>${esc(x.text)}</div>`).join("")}</div>${t.status !== "Resolved" || true ? `<form id="rpl" class="checker" style="margin-top:14px"><input name="text" placeholder="Write a reply…" required aria-label="Reply" /><button class="btn" type="submit">Send</button></form>` : ""}`,
     });
     $("#rpl", m.el).onsubmit = async (e) => {
       e.preventDefault();
@@ -1420,7 +1420,7 @@
     };
   }
   const invoiceHtml = (i) =>
-    `<!doctype html><meta charset="utf-8"><title>${i.id}</title><body style="font-family:Arial,sans-serif;max-width:640px;margin:40px auto;color:#111"><h1 style="margin:0">SADAM</h1><p style="color:#666;margin-top:4px">Invoice ${i.id}</p><hr><p><b>Billed to:</b> ${esc(data.profile.name)}<br>${esc(data.profile.email)}</p><p><b>Date:</b> ${dfmt(i.date)}<br><b>Due:</b> ${dfmt(i.due)}<br><b>Status:</b> ${i.status}</p><table style="width:100%;border-collapse:collapse"><tr style="background:#eee"><th align="left" style="padding:10px">Description</th><th align="right" style="padding:10px">Amount</th></tr><tr><td style="padding:10px">${esc(i.plan)} plan (monthly)</td><td align="right" style="padding:10px">$${i.amount.toFixed(2)}</td></tr><tr><td style="padding:10px"><b>Total</b></td><td align="right" style="padding:10px"><b>$${i.amount.toFixed(2)}</b></td></tr></table><p style="color:#888;font-size:12px;margin-top:40px">Demo invoice generated by the Sadam concept site.</p></body>`;
+    `<!doctype html><meta charset="utf-8"><title>${i.id}</title><body style="font-family:Arial,sans-serif;max-width:640px;margin:40px auto;color:#111"><h1 style="margin:0">HUSSAIN</h1><p style="color:#666;margin-top:4px">Invoice ${i.id}</p><hr><p><b>Billed to:</b> ${esc(data.profile.name)}<br>${esc(data.profile.email)}</p><p><b>Date:</b> ${dfmt(i.date)}<br><b>Due:</b> ${dfmt(i.due)}<br><b>Status:</b> ${i.status}</p><table style="width:100%;border-collapse:collapse"><tr style="background:#eee"><th align="left" style="padding:10px">Description</th><th align="right" style="padding:10px">Amount</th></tr><tr><td style="padding:10px">${esc(i.plan)} plan (monthly)</td><td align="right" style="padding:10px">$${i.amount.toFixed(2)}</td></tr><tr><td style="padding:10px"><b>Total</b></td><td align="right" style="padding:10px"><b>$${i.amount.toFixed(2)}</b></td></tr></table><p style="color:#888;font-size:12px;margin-top:40px">Demo invoice generated by the Hussain concept site.</p></body>`;
   function download(name, text, type) {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([text], { type }));
@@ -1586,7 +1586,7 @@
           html: `<div class="card" style="padding:0;overflow:hidden;height:300px"><div class="ph" style="height:100%">${img(t2[0], +a.dataset.i, 1100)}</div></div><p style="margin-top:14px">${esc(t2[2])}</p>`,
           actions: [
             {
-              label: "Ask Sadi about this",
+              label: "Ask Hussain about this",
               kind: "secondary",
               onClick: () =>
                 window.SadamAssistant && SadamAssistant.open(t2[1]),

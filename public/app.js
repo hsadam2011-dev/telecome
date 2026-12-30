@@ -1,8 +1,8 @@
-/* SADAM common behaviours. Every block only runs if its elements exist on the page. */
+/* HUSSAIN common behaviours. Every block only runs if its elements exist on the page. */
 (function () {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const D = window.SADAM_DATA || {
+  const D = window.HUSSAIN_DATA || {
     STATS: {},
     PLANS: {},
     CITIES: [],
@@ -419,7 +419,7 @@
             label: "Latency (ms) — lower is better",
             data: s.values,
             backgroundColor: s.labels.map((l) =>
-              l.startsWith("Sadam") || l === "Edge" ? PAL[0] : "#3a465d",
+              l.startsWith("Hussain") || l === "Edge" ? PAL[0] : "#3a465d",
             ),
             borderRadius: 10,
           },
@@ -436,7 +436,7 @@
             label: "Typical peak speed (Mbps)",
             data: s.values,
             backgroundColor: s.labels.map((l) =>
-              l.startsWith("Sadam") ? PAL[1] : "#3a465d",
+              l.startsWith("Hussain") ? PAL[1] : "#3a465d",
             ),
             borderRadius: 10,
           },

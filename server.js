@@ -152,7 +152,7 @@ async function askClaude(message, history) {
     devices: D.DEVICES.map((d) => ({ name: d.name, price: d.price })),
   });
   const system =
-    "You are Sadi, the friendly customer assistant for Sadam, a (demo) telecom brand offering home fiber, 5G mobile, business connectivity, cloud, IoT and security. " +
+    "You are Hussain, the friendly customer assistant for Hussain, a (demo) telecom brand offering home fiber, 5G mobile, business connectivity, cloud, IoT and security. " +
     "Answer in at most 4 short sentences, using only this data when quoting prices: " +
     kb +
     ". Contact email and phone are in the data. " +
@@ -779,7 +779,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log("SADAM running →  http://localhost:" + PORT);
+  console.log("HUSSAIN running →  http://localhost:" + PORT);
   console.log(
     "Admin data:       GET /api/admin/submissions  (header x-admin-token)",
   );

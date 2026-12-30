@@ -1,0 +1,65 @@
+{
+ "roaming": [
+  {
+   "name": "Europe pass",
+   "info": "10 GB, 30 days",
+   "price": "$12"
+  },
+  {
+   "name": "Gulf pass",
+   "info": "5 GB, 15 days",
+   "price": "$10"
+  },
+  {
+   "name": "World pass",
+   "info": "3 GB, 30 days",
+   "price": "$25"
+  }
+ ],
+ "topups": [
+  {
+   "name": "Mini",
+   "info": "2 GB, 7 days",
+   "price": "$3"
+  },
+  {
+   "name": "Plus",
+   "info": "10 GB, 30 days",
+   "price": "$10"
+  },
+  {
+   "name": "Max",
+   "info": "40 GB, 30 days",
+   "price": "$25"
+  }
+ ],
+ "devices": [
+  {
+   "name": "5G home router",
+   "info": "Wi-Fi 6, plug in and go",
+   "price": "$99"
+  },
+  {
+   "name": "Mesh kit",
+   "info": "3 units for large homes",
+   "price": "$149"
+  },
+  {
+   "name": "Pocket hotspot",
+   "info": "All-day battery",
+   "price": "$59"
+  }
+ ],
+ "stores": [
+  {
+   "name": "Central store",
+   "info": "Demo location, open 9\u201318",
+   "price": "Visit"
+  },
+  {
+   "name": "Airport kiosk",
+   "info": "Demo location, SIM and eSIM",
+   "price": "Visit"
+  }
+ ]
+}

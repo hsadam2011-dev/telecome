@@ -1,4 +1,4 @@
-/* Sadi — customer assistant widget (floating on every page, inline on assistant.html) */
+/* Hussain — customer assistant widget (floating on every page, inline on assistant.html) */
 (function () {
   const E = window.SadamEngine,
     UI = window.SadamUI,
@@ -60,16 +60,16 @@
   /* ---------- DOM ---------- */
   const el = document.createElement("section");
   el.className = "sadi " + (inline ? "inline" : "float");
-  el.setAttribute("aria-label", "Sadi, Sadam's AI assistant");
+  el.setAttribute("aria-label", "Hussain, Hussain's AI assistant");
   const canSpeak = "speechSynthesis" in window;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   el.innerHTML = `
-    <div class="sadi-head"><div class="sadi-av">✦</div><div><b>Sadi</b><small>AI assistant · online</small></div>
+    <div class="sadi-head"><div class="sadi-av">✦</div><div><b>Hussain</b><small>AI assistant · online</small></div>
       <div class="hb">${canSpeak ? '<button data-snd title="Read replies aloud" aria-label="Read replies aloud">🔊</button>' : ""}<button data-clr title="New chat" aria-label="New chat">↺</button>${inline ? "" : '<button data-x title="Close" aria-label="Close chat">✕</button>'}</div></div>
     <div class="sadi-body" role="log" aria-live="polite"></div>
     <div class="sadi-chips"></div>
-    <form class="sadi-in"><input placeholder="Ask about plans, coverage, support…" aria-label="Message Sadi" autocomplete="off" maxlength="500" />${SR ? '<button type="button" class="mic" title="Speak" aria-label="Speak">🎤</button>' : ""}<button type="submit" aria-label="Send">➤</button></form>
-    <div class="sadi-foot">Sadi is an AI and can make mistakes. Demo data only.</div>`;
+    <form class="sadi-in"><input placeholder="Ask about plans, coverage, support…" aria-label="Message Hussain" autocomplete="off" maxlength="500" />${SR ? '<button type="button" class="mic" title="Speak" aria-label="Speak">🎤</button>' : ""}<button type="submit" aria-label="Send">➤</button></form>
+    <div class="sadi-foot">Hussain is an AI and can make mistakes. Demo data only.</div>`;
   const body = $(".sadi-body", el),
     chipsEl = $(".sadi-chips", el),
     form = $("form", el),
@@ -89,7 +89,7 @@
     nudge = document.createElement("div");
     nudge.id = "sadiNudge";
     nudge.innerHTML =
-      '👋 Hi, I\'m <b>Sadi</b>! Need help choosing a plan?<button aria-label="Dismiss">✕</button>';
+      '👋 Hi, I\'m <b>Hussain</b>! Need help choosing a plan?<button aria-label="Dismiss">✕</button>';
     document.body.append(launcher, nudge);
     launcher.onclick = () => (opened ? close() : open());
     nudge.onclick = (e) => {
@@ -129,7 +129,7 @@
     if (c.type === "steps")
       return `<div class="cardx"><h4>${esc(c.title)}</h4><ol class="stp">${c.steps.map((s) => `<li>${md(s)}</li>`).join("")}</ol></div>`;
     if (c.type === "contact")
-      return `<div class="cardx"><h4>Contact Sadam</h4><p style="margin:4px 0 0;font-size:.85rem">✉ <a class="inl" href="mailto:${window.SADAM_DATA.CONTACT.email}">${window.SADAM_DATA.CONTACT.email}</a><br>☎ <a class="inl" href="tel:${window.SADAM_DATA.CONTACT.phone}">${window.SADAM_DATA.CONTACT.phone}</a><br>🕗 Phone 8am–8pm · Chat 24/7</p><div class="row"><a class="btn" href="tel:${window.SADAM_DATA.CONTACT.phone}">Call now</a><button class="btn secondary" data-modal="callback">Callback</button></div></div>`;
+      return `<div class="cardx"><h4>Contact Hussain</h4><p style="margin:4px 0 0;font-size:.85rem">✉ <a class="inl" href="mailto:${window.HUSSAIN_DATA.CONTACT.email}">${window.HUSSAIN_DATA.CONTACT.email}</a><br>☎ <a class="inl" href="tel:${window.HUSSAIN_DATA.CONTACT.phone}">${window.HUSSAIN_DATA.CONTACT.phone}</a><br>🕗 Phone 8am–8pm · Chat 24/7</p><div class="row"><a class="btn" href="tel:${window.HUSSAIN_DATA.CONTACT.phone}">Call now</a><button class="btn secondary" data-modal="callback">Callback</button></div></div>`;
     if (c.type === "track")
       return `<div class="cardx" data-track="${esc(c.id)}"><h4>${esc(c.id)}</h4><p class="muted" style="margin:0;font-size:.85rem">Looking up…</p></div>`;
     return "";
@@ -328,7 +328,7 @@
       speaking = !speaking;
       snd.classList.toggle("on", speaking);
       if (!speaking) speechSynthesis.cancel();
-      else window.toast && toast("Sadi will read replies aloud");
+      else window.toast && toast("Hussain will read replies aloud");
     };
   if (SR) {
     const mic = $(".mic", el);
