@@ -309,11 +309,9 @@
         status.textContent = "";
       }
       try {
-        const d = await api(form.dataset.endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(body),
-        });
+        const d = form.dataset.endpoint === "/api/contact"
+          ? body.website ? { ok: false, error: "Message not sent." } : await sendMail((delete body.website, body))
+          : await api(form.dataset.endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
         if (status) {
           status.className = "form-status " + (d.ok ? "ok" : "err");
           status.textContent = d.ok ? d.message : d.error;
@@ -884,7 +882,7 @@
     const run = (q) =>
       api("/api/coverage?q=" + encodeURIComponent(q))
         .then((d) =>
-          render(d.ok ? (q ? d.results : d.results.slice(0, 5)) : []),
+          render(d.ok ? (d.results) : []),
         )
         .catch(
           () => (out.innerHTML = `<p class="form-status err">${OFFLINE}</p>`),

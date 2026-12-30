@@ -4819,19 +4819,19 @@ button.hub {
 
 /* ===================== colour themes (default: Sunset) ===================== */
 :root {
-  --h: 268;
+  --h: 198;
   --ha: 22;
-  --a: #ff8a3d;
-  --b: #ff3d81;
+  --a: #2dd4bf;
+  --b: #38bdf8;
   --c: #ffd166;
   --d: #9b7bff;
   --e: #5ad1ff;
   --f: #c8f77a;
-  --a-rgb: 255 138 61;
-  --b-rgb: 255 61 129;
+  --a-rgb: 45 212 191;
+  --b-rgb: 56 189 248;
   --c-rgb: 255 209 102;
   --d-rgb: 155 123 255;
-  --on-a: #1d0c04;
+  --on-a: #04141c;
   --art: hue-rotate(0deg);
   --bg: hsl(var(--h) 44% 5%);
   --panel: hsl(var(--h) 34% 9%);

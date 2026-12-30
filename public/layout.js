@@ -15,7 +15,7 @@
   <div id="scrollbar"></div>
   <header class="nav-shell" id="navShell">
     <nav class="topbar wrap">
-      <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>HUSSAIN<small class="tel">TELECOM</small></span></a>
+      <a class="logo" href="index.html"><span class="logo-mark"><img src="logo.svg" alt=""></span><span>HUSSAIN<small class="tel">TELECOM</small></span></a>
       <div class="navlinks" id="navlinks">
         <a href="about.html" class="${on("about.html").trim()}">About</a>
         <div class="dd">
@@ -45,7 +45,7 @@
               )
               .join("")}</div></div>
           <button class="iconbtn" data-search aria-label="Search the site">Search <kbd>Ctrl K</kbd></button>
-          <span id="navAuth"><a class="btn sm secondary" href="signin.html">Sign in</a></span>
+          
           <a class="btn sm" href="plans.html">Get Connected ↗</a>
         </div>
       </div>
@@ -58,13 +58,13 @@
     <div class="wrap">
       <div class="footer-links">
         <div>
-          <a class="logo" href="index.html"><span class="logo-mark">⌁</span><span>HUSSAIN.</span></a>
+          <a class="logo" href="index.html"><span class="logo-mark"><img src="logo.svg" alt=""></span><span>HUSSAIN.</span></a>
           <p>Connecting people. Empowering possibilities. Building tomorrow.</p>
-          <div class="foot-contact"><a href="mailto:sadaminfo@gmail.com">✉ sadaminfo@gmail.com</a><a href="tel:0708405090">☎ 0708405090</a></div>
+          <div class="foot-contact"><a href="mailto:h.sadam2011@gmail.com">✉ h.sadam2011@gmail.com</a><a href="tel:0708405090">☎ 0708405090</a></div>
         </div>
         <div><h4>Company</h4><a href="about.html">About Us</a><a href="about.html#vision">Our Mission</a><a href="journal.html">Insights</a><a href="contact.html">Contact</a></div>
         <div><h4>Solutions</h4><a href="5g.html">5G Mobile</a><a href="fiber.html">Fiber Internet</a><a href="business.html">Business</a><a href="cloud.html">Cloud</a></div>
-        <div><h4>Explore</h4><a href="plans.html">Plans</a><a href="coverage.html">Coverage</a><a href="network.html">Network Status</a><a href="enterprise.html">Enterprise</a><a href="support.html">Support</a><a href="assistant.html">Hussain AI</a><a href="signin.html">Sign in</a></div>
+        <div><h4>Explore</h4><a href="plans.html">Plans</a><a href="coverage.html">Coverage</a><a href="network.html">Network Status</a><a href="enterprise.html">Enterprise</a><a href="support.html">Support</a><a href="assistant.html">Hussain AI</a></div>
         <div><h4>Innovation</h4><a href="innovation-iot.html">Intelligent IoT</a><a href="innovation-immersive.html">Immersive</a><a href="innovation-edge.html">Edge Computing</a><a href="security.html">Security</a></div>
       </div>
       <div class="footer-bottom">

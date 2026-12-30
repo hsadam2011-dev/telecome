@@ -6,19 +6,16 @@
   };
   dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest(".x")) dlg.close(); });
   dlg.addEventListener("close", () => (dlg.innerHTML = ""));
-  const save = (row) => new Promise((ok, no) => {
-    const r = indexedDB.open("hussain", 1);
-    r.onupgradeneeded = () => r.result.createObjectStore("requests", { autoIncrement: true });
-    r.onerror = no;
-    r.onsuccess = () => { const t = r.result.transaction("requests", "readwrite"); t.objectStore("requests").add(row); t.oncomplete = ok; t.onerror = no; };
-  });
   const form = (title, kind, detail = "") => {
-    open(title, `<form><input name="name" placeholder="Your name" required><input name="phone" type="tel" placeholder="Phone number" required><textarea name="detail" placeholder="Details"></textarea><button class="btn">Save request</button><small>Demo: saved in this browser only. Nothing is sent or charged.</small></form>`);
+    open(title, `<form><input name="name" placeholder="Your name" required><input name="phone" type="tel" placeholder="Phone number" required><textarea name="detail" placeholder="Details"></textarea><button class="btn">Send request</button><small>Sent to our team by email. Nothing is charged.</small></form>`);
     const f = dlg.querySelector("form"); f.detail.value = detail;
     f.onsubmit = async (e) => {
       e.preventDefault();
-      try { await save({ kind, ...Object.fromEntries(new FormData(f)), at: Date.now() }); dlg.close(); window.toast("Request saved ✓"); }
-      catch { window.toast("Could not save in this browser"); }
+      try {
+        const d = await sendMail({ request: kind, ...Object.fromEntries(new FormData(f)) });
+        if (d.ok) dlg.close();
+        window.toast(d.ok ? d.message : d.error);
+      } catch { window.toast("Not sent. Check your connection."); }
     };
   };
   let db;

@@ -274,7 +274,7 @@
         );
       return out(
         "Which city are you in? Type its name and I'll check 5G and fiber availability.",
-        { chips: ["Kabul", "Dubai", "London", "Frankfurt"] },
+        { chips: ["Kabul", "Herat", "Balkh", "Kandahar"] },
         { await: "city" },
       );
     }
@@ -308,7 +308,7 @@
     [
       /\b(sign in|signin|sign up|signup|log in|login|log into|register|my account|create (an )?account|dashboard|forgot (my )?password)\b/,
       "You can **create a free account or sign in** to see your usage, bills, offers, videos and devices in one dashboard. A demo account is available on the sign-in page.",
-      link("Sign in / create account", "signin.html"),
+      link("Contact us", "contact.html"),
     ],
     [
       /\b(5g)\b.*\b(what|how|work|speed|better)\b|\bwhat is 5g\b/,
@@ -758,7 +758,7 @@
       return t === "try another city"
         ? out(
             "Sure — which city?",
-            { chips: ["Kabul", "Dubai", "London"] },
+            { chips: ["Kabul", "Herat", "Balkh"] },
             { await: "city" },
           )
         : t === "another one"

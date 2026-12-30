@@ -1,7 +1,7 @@
 /* Colour themes. Loaded in <head> so the saved theme is applied before first paint (no flash). */
 (function () {
   const THEMES = {
-    sunset: { label: "Sunset", sw: ["#ff8a3d", "#ff3d81"] },
+    sunset: { label: "Lagoon", sw: ["#2dd4bf", "#38bdf8"] },
     ocean: { label: "Ocean", sw: ["#38d0f5", "#4f6bff"] },
     aurora: { label: "Aurora", sw: ["#b78bff", "#6c7bff"] },
     emerald: { label: "Emerald", sw: ["#77f7cf", "#7a87ff"] },

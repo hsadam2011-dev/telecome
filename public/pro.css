@@ -28,3 +28,18 @@ dialog.pro :is(input,textarea){font:inherit;padding:12px;border-radius:10px;bord
 dialog.pro .x{float:right;background:none;border:0;color:inherit;font-size:20px;cursor:pointer}
 .auth.clean{display:flex;justify-content:center}.auth.clean .auth-panel{width:100%;max-width:520px}
 @media(prefers-reduced-motion:reduce){.ticker div,dialog.pro[open],.lu{animation:none!important}}
+
+.logo-mark img,.ld-mark img{width:100%;height:100%;display:block}.logo-mark{background:none;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-4deg)}}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(40% 35% at 20% 30%,#2dd4bf33,transparent),radial-gradient(35% 40% at 80% 70%,#38bdf833,transparent),radial-gradient(#ffffff14 1px,transparent 1.5px) 0 0/34px 34px;animation:sky 18s ease-in-out infinite alternate}
+@keyframes sky{to{transform:translate(6%,-5%) scale(1.08)}}
+@view-transition{navigation:auto}
+@supports (animation-timeline:view()){main section>.wrap{animation:rise both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+@keyframes rise{from{opacity:0;transform:translateY(50px) scale(.97)}}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px #2dd4bf55}
+.prov{display:flex;flex-wrap:wrap;gap:8px}.prov span{padding:8px 14px;border-radius:30px;border:1px solid #38bdf855;transition:transform .2s}.prov span:hover{transform:scale(1.12)}.prov .on{background:var(--a);color:var(--on-a);animation:glow 2.4s infinite}
+@keyframes glow{50%{box-shadow:0 0 18px var(--a)}}
+.step{transition:transform .25s}.step:hover{transform:rotate(-2deg) translateY(-6px)}
+.kmap{width:100%;height:420px;border:1px solid #38bdf855;border-radius:20px}
+dialog.pro{background:#0a2430}
+@media(prefers-reduced-motion:reduce){*,body::before{animation:none!important}}

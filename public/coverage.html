@@ -6,9 +6,9 @@
     <title>Coverage — HUSSAIN</title>
     <meta
       name="description"
-      content="Check Hussain 5G and fiber coverage by city."
+      content="Check Hussain 5G and fiber coverage by province."
     />
-    <meta name="theme-color" content="#0c0815" />
+    <meta name="theme-color" content="#04141c" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff8a3d'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%231d0c04'%3E%E2%8C%81%3C/text%3E%3C/svg%3E"
@@ -23,12 +23,13 @@
     <link rel="apple-touch-icon" href="icon-192.png" />
     <script src="theme.js"></script>
     <link rel="stylesheet" href="style.css" />
-  </head>
+  <link rel="icon" href="logo.svg">
+</head>
   <body>
     <div id="pageLoader" role="status" aria-label="Loading">
       <div class="ld-wrap">
         <div class="ld-ring"></div>
-        <div class="ld-mark">⌁</div>
+        <div class="ld-mark"><img src="logo.svg" alt=""></div>
       </div>
       <div class="ld-name">HUSSAIN<i>.</i></div>
       <div class="ld-bar"><span></span></div>
@@ -50,7 +51,7 @@
             A network that <span class="gradient">goes further.</span>
           </h1>
           <p class="lead reveal">
-            Search demo coverage by city. Real address-level checks can be
+            Search demo coverage by province. Real address-level checks can be
             connected to your own coverage database.
           </p>
           <div class="actions reveal"></div>
@@ -60,11 +61,11 @@
         <div class="wrap split">
           <div class="reveal left">
             <span class="eyebrow">CHECK AVAILABILITY</span>
-            <h2>Is Hussain <span class="gradient">in your city?</span></h2>
+            <h2>Is Hussain <span class="gradient">in your province?</span></h2>
             <form class="checker" id="coverageForm">
               <input
-                placeholder="Type a city or country, e.g. Kabul"
-                aria-label="City or country"
+                placeholder="Type a province, e.g. Kabul"
+                aria-label="Province"
               /><button class="btn" type="submit">Search ↗</button>
             </form>
             <div id="coverageOut"></div>
@@ -172,7 +173,7 @@
         <div class="wrap">
           <div class="cta-band reveal">
             <span class="eyebrow">READY WHEN YOU ARE</span>
-            <h2>Found your city?</h2>
+            <h2>Found your province?</h2>
             <p class="lead">Choose a plan and get connected.</p>
             <div class="actions">
               <a class="btn" href="plans.html">Choose a plan ↗</a
@@ -189,7 +190,8 @@
     <script src="account-core.js"></script>
     <script src="layout.js"></script>
     <script src="ui.js"></script>
-    <script src="auth.js"></script>
+    <script src="config.js"></script>
+    <script src="web3.js"></script>
     <script src="app.js"></script>
     <script src="features.js"></script>
     <script src="assistant.js"></script>

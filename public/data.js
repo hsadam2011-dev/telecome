@@ -3,28 +3,7 @@
      even when the Node server is NOT running (just open index.html).
    - server.js require()s this same file, so the API returns identical data. */
 (function (root) {
-  const CITIES = [
-    ["Kabul", "Afghanistan", "5G", "Fiber"],
-    ["Herat", "Afghanistan", "5G", "Planned"],
-    ["Mazar-i-Sharif", "Afghanistan", "Rolling out", "Planned"],
-    ["Kandahar", "Afghanistan", "Rolling out", "Planned"],
-    ["Dubai", "UAE", "5G", "Fiber"],
-    ["Istanbul", "Türkiye", "5G", "Fiber"],
-    ["Frankfurt", "Germany", "5G", "Fiber"],
-    ["London", "United Kingdom", "5G", "Fiber"],
-    ["Paris", "France", "5G", "Fiber"],
-    ["New York", "USA", "5G", "Fiber"],
-    ["Toronto", "Canada", "5G", "Fiber"],
-    ["São Paulo", "Brazil", "5G", "Rolling out"],
-    ["Lagos", "Nigeria", "Rolling out", "Planned"],
-    ["Nairobi", "Kenya", "Rolling out", "Planned"],
-    ["Mumbai", "India", "5G", "Fiber"],
-    ["Singapore", "Singapore", "5G", "Fiber"],
-    ["Tokyo", "Japan", "5G", "Fiber"],
-    ["Sydney", "Australia", "5G", "Fiber"],
-    ["Islamabad", "Pakistan", "Rolling out", "Planned"],
-    ["Tehran", "Iran", "Planned", "Planned"],
-  ].map(([city, country, g5, fiber]) => ({ city, country, "5g": g5, fiber }));
+  const CITIES = [["Badakhshan","Afghanistan","Planned","Planned"],["Badghis","Afghanistan","Planned","Planned"],["Baghlan","Afghanistan","Planned","Planned"],["Balkh","Afghanistan","5G","Fiber"],["Bamyan","Afghanistan","Planned","Planned"],["Daykundi","Afghanistan","Planned","Planned"],["Farah","Afghanistan","Planned","Planned"],["Faryab","Afghanistan","Planned","Planned"],["Ghazni","Afghanistan","Planned","Planned"],["Ghor","Afghanistan","Planned","Planned"],["Helmand","Afghanistan","Planned","Planned"],["Herat","Afghanistan","5G","Fiber"],["Jowzjan","Afghanistan","Planned","Planned"],["Kabul","Afghanistan","5G","Fiber"],["Kandahar","Afghanistan","5G","Fiber"],["Kapisa","Afghanistan","Planned","Planned"],["Khost","Afghanistan","Planned","Planned"],["Kunar","Afghanistan","Planned","Planned"],["Kunduz","Afghanistan","Planned","Planned"],["Laghman","Afghanistan","Planned","Planned"],["Logar","Afghanistan","Planned","Planned"],["Nangarhar","Afghanistan","5G","Fiber"],["Nimruz","Afghanistan","Planned","Planned"],["Nuristan","Afghanistan","Planned","Planned"],["Paktia","Afghanistan","Planned","Planned"],["Paktika","Afghanistan","Planned","Planned"],["Panjshir","Afghanistan","Planned","Planned"],["Parwan","Afghanistan","Planned","Planned"],["Samangan","Afghanistan","Planned","Planned"],["Sar-e Pol","Afghanistan","Planned","Planned"],["Takhar","Afghanistan","Planned","Planned"],["Uruzgan","Afghanistan","Planned","Planned"],["Wardak","Afghanistan","Planned","Planned"],["Zabul","Afghanistan","Planned","Planned"],].map(([city, country, g5, fiber]) => ({ city, country, "5g": g5, fiber }));
 
   const PLANS = {
     fiber: [
@@ -276,7 +255,7 @@
     bubble: {
       points: [
         { label: "Kabul", x: 14, y: 520, r: 18 },
-        { label: "Dubai", x: 8, y: 900, r: 26 },
+        { label: "Herat", x: 8, y: 900, r: 26 },
         { label: "Frankfurt", x: 6, y: 950, r: 30 },
         { label: "Mumbai", x: 19, y: 460, r: 34 },
         { label: "Lagos", x: 31, y: 240, r: 20 },
@@ -425,7 +404,7 @@
     DEVICES,
     SUPPORT_FAQ,
     orderStage,
-    CONTACT: { email: "sadaminfo@gmail.com", phone: "0708405090" },
+    CONTACT: { email: "h.sadam2011@gmail.com", phone: "0708405090" },
   };
   if (typeof module === "object" && module.exports) module.exports = D;
   else root.HUSSAIN_DATA = D;

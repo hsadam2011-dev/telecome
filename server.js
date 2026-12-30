@@ -182,7 +182,7 @@ async function askClaude(message, history) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: process.env.ANTHROPIC_MODEL || "claude-sonnet-5-5",
+        model: process.env.ANTHROPIC_MODEL || "claude-haiku-5-5",
         max_tokens: 400,
         system,
         messages: clean2,
@@ -593,7 +593,7 @@ async function api(req, res, url) {
         b.ctx && typeof b.ctx === "object" ? b.ctx : {},
       );
       let source = "local";
-      if (r.fallback) {
+      {
         const txt = await askClaude(message, b.history);
         if (txt) {
           r.text = txt;
